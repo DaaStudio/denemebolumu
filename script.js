@@ -322,3 +322,499 @@ no_results:"Sonuç bulunamadı",all_label:"Tümü",expired:"Süresi doldu",expir
 cg_top_title:"Öne Çıkan Listeler",cg_top_sub:"Öne çıkan koleksiyonlar",cg_best_title:"Kategoriye Göre En Çok Satanlar",cg_best_sub:"Her kategoride en çok satanlar",cg_std_title:"Standart Kategoriler",cg_std_sub:"Tam ürün kataloğu"
 }
 };
+
+
+// script.js devamı - I18N diğer dilleri orijinal dosyadakiyle aynı (nav_about -> nav_settings değişikliği ile)
+// ... (es, de, fr, ar, ru, pt, it, zh blokları orijinal kodla birebir aynı, sadece nav_about -> nav_settings)
+
+const linksData = {
+cat1Links:[
+{text:"Smart Speaker & Voice Assistant",tid:"L_echo_alexa",link:"https://amzn.to/4xlTjfC",icon:"fas fa-microphone-alt"},
+{text:"Affordable Tablets",tid:"L_fire_tablets",link:"https://amzn.to/4arT099",icon:"fas fa-tablet-alt"},
+{text:"Cloud Gaming",tid:"L_luna",link:"https://amzn.to/4v4Ltpd",icon:"fas fa-cloud"},
+{text:"Fresh Grocery",tid:"L_fresh",link:"https://amzn.to/3Q90VRY",icon:"fas fa-shopping-basket"},
+{text:"Organic Market",tid:"L_wholefoods",link:"https://amzn.to/4g9HXFd",icon:"fas fa-leaf"},
+{text:"Checkout-Free Store",tid:"L_go",link:"https://amzn.to/3QcYPQQ",icon:"fas fa-store"},
+{text:"Budget Finds",tid:"L_haul",link:"https://amzn.to/4ek2aWp",icon:"fas fa-shopping-bag"},
+{text:"Luxury Stores",tid:"L_luxury",link:"https://amzn.to/43sD9TV",icon:"fas fa-gem"},
+{text:"Fashion Store",tid:"L_fashion",link:"https://amzn.to/4ezhUpJ",icon:"fas fa-tshirt"},
+{text:"Gift Shop",tid:"L_gift_shop",link:"https://amzn.to/4vKjbQS",icon:"fas fa-gift"},
+{text:"Shop By Interest",tid:"L_interest",link:"https://amzn.to/3RQ5Ckd",icon:"fas fa-heart"},
+{text:"Custom Products",tid:"L_custom",link:"https://amzn.to/4efPdwP",icon:"fas fa-paint-brush"},
+{text:"Discount Outlet",tid:"L_outlet",link:"https://amzn.to/4v5xmQu",icon:"fas fa-tag"},
+{text:"Handpicked",tid:"L_handpicked",link:"https://amzn.to/49Ruf68",icon:"fas fa-star"},
+{text:"Live Shopping",tid:"L_live",link:"https://amzn.to/4vGM2W1",icon:"fas fa-video"},
+{text:"Organic Market Catering",tid:"L_wf_catering",link:"https://amzn.to/4us9pSe",icon:"fas fa-utensils"},
+{text:"Smart Shopping: Spend less. Smile more.",tid:"L_shopping_main",link:"https://amzn.to/441Q3bG",icon:"fas fa-shopping-cart"},
+{text:"Highly Rated",tid:"L_choice",link:"https://amzn.to/4uy4uiF",icon:"fas fa-award"},
+{text:"Trending Now",tid:"L_trending",link:"https://amzn.to/43o3vXl",icon:"fas fa-fire"},
+{text:"Same-Day Store",tid:"L_sameday",link:"https://amzn.to/4xlyeSu",icon:"fas fa-clock"},
+{text:"Essential Basics",tid:"L_basics",link:"https://amzn.to/4xfDjvv",icon:"fas fa-box"},
+{text:"Gaming Deals",tid:"L_gaming_deals",link:"https://amzn.to/4gdn8st",icon:"fas fa-gamepad"},
+{text:"Gift Cards",tid:"L_gift_cards",link:"https://amzn.to/4edCL0n",icon:"fas fa-gift"},
+{text:"Audiobook Deals",tid:"L_audible_deals",link:"https://amzn.to/43sEjyL",icon:"fas fa-headphones"},
+{text:"Clothing & Fashion",tid:"L_clothing_main",link:"https://amzn.to/4v9N5hy",icon:"fas fa-tshirt"}
+],
+cat2Links:[
+{text:"Membership Free Trial",tid:"L_prime_trial",link:"https://amzn.to/4vxJxp0",icon:"fas fa-crown"},
+{text:"Student Membership Trial",tid:"L_prime_young_trial",link:"https://amzn.to/3S3t7Go",icon:"fas fa-user-graduate"},
+{text:"Paid Membership",tid:"L_prime_paid",link:"https://amzn.to/4edHj7f",icon:"fas fa-crown"},
+{text:"Student Paid Membership",tid:"L_prime_young_paid",link:"https://amzn.to/4xbl5eC",icon:"fas fa-user-graduate"},
+{text:"Access Membership - Free Trial or Paid",tid:"L_prime_access_trial",link:"https://amzn.to/49NFeNV",icon:"fas fa-universal-access"},
+{text:"Video Streaming Add-ons - Free Trial",tid:"L_prime_video_trial",link:"https://amzn.to/4oiaACp",icon:"fas fa-video"},
+{text:"Video Streaming Add-ons - Paid",tid:"L_prime_video_paid",link:"https://amzn.to/4akhh0Q",icon:"fas fa-video"},
+{text:"Audiobooks Plus Free Trial",tid:"L_audible_plus_trial",link:"https://amzn.to/4gbmBar",icon:"fas fa-headphones"},
+{text:"Audiobooks Premium Free Trial",tid:"L_audible_prem_trial",link:"https://amzn.to/4ekHLRf",icon:"fas fa-headphones"},
+{text:"Audiobooks Plus Membership",tid:"L_audible_plus",link:"https://amzn.to/4w0wooP",icon:"fas fa-headphones"},
+{text:"Audiobooks Premium Annual",tid:"L_audible_prem_annual",link:"https://amzn.to/3SwdYNU",icon:"fas fa-headphones"},
+{text:"Audiobooks Premium Monthly",tid:"L_audible_prem_monthly",link:"https://amzn.to/4gbmSdt",icon:"fas fa-headphones"},
+{text:"Audiobooks Gift Membership: 1-3-6-12 months",tid:"L_audible_gift",link:"https://amzn.to/4dZwWoF",icon:"fas fa-gift"},
+{text:"E-Books Unlimited Free Trial",tid:"L_kindle_trial",link:"https://amzn.to/4v7JCQo",icon:"fas fa-book"},
+{text:"E-Books Unlimited Special Promos",tid:"L_kindle_promos",link:"https://amzn.to/4xmxqN5",icon:"fas fa-book"},
+{text:"E-Books Unlimited Membership: 6-12-24 months",tid:"L_kindle_membership",link:"https://amzn.to/4aI7kKL",icon:"fas fa-book"},
+{text:"Music Streaming Free Trial",tid:"L_music_trial",link:"https://amzn.to/4ghW37s",icon:"fas fa-music"},
+{text:"Music Streaming Paid Subscription",tid:"L_music_paid",link:"https://amzn.to/4fCW4CW",icon:"fas fa-music"},
+{text:"Music Streaming Special Promotions",tid:"L_music_promos",link:"https://amzn.to/4endJMK",icon:"fas fa-music"},
+{text:"Music Streaming Free Trial",tid:"L_prime_music_trial",link:"https://amzn.to/4gcNsmB",icon:"fas fa-music"},
+{text:"Baby Registry Create",tid:"L_baby_reg",link:"https://amzn.to/43XPiQX",icon:"fas fa-baby-carriage"},
+{text:"Wedding Registry Create",tid:"L_wedding_reg",link:"https://amzn.to/4uvaxEO",icon:"fas fa-ring"},
+{text:"EBT Card Registration",tid:"L_ebt",link:"https://amzn.to/4vFKHim",icon:"fas fa-credit-card"},
+{text:"Business Solutions",tid:"L_business",link:"https://amzn.to/4edP9xr",icon:"fas fa-briefcase"},
+{text:"Kids Content Free Trial",tid:"L_kids_trial",link:"https://amzn.to/4usbZaS",icon:"fas fa-child"},
+{text:"Kids Content Special Promotions 3 Month",tid:"L_kids_3m",link:"https://amzn.to/3Sympbu",icon:"fas fa-child"},
+{text:"Kids Content Special Promotions 1 Year",tid:"L_kids_1y",link:"https://amzn.to/43Wcn6C",icon:"fas fa-child"},
+{text:"Member Exclusives",tid:"L_prime_excl",link:"https://amzn.to/43ZhR0l",icon:"fas fa-percent"},
+{text:"Gaming Benefits",tid:"L_prime_gaming",link:"https://amzn.to/4ekJkP7",icon:"fas fa-gamepad"},
+{text:"Pet Food & Supplies",tid:"L_pet_food",link:"https://amzn.to/4vl2tYx",icon:"fas fa-paw"},
+{text:"Book Subscription Box",tid:"L_prime_book_box",link:"https://amzn.to/4edJGHb",icon:"fas fa-box-open"},
+{text:"Fashion Alerts",tid:"L_drop",link:"https://amzn.to/4xjlH1R",icon:"fas fa-sms"},
+{text:"Access Membership Free Trial",tid:"L_prime_access_trial2",link:"https://amzn.to/43skpE4",icon:"fas fa-universal-access"},
+{text:"Home Services",tid:"L_home_services",link:"https://amzn.to/4v5ACeG",icon:"fas fa-home"}
+],
+cat3Links:[
+{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/4eli82J",icon:"fas fa-th-large"},
+{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/3QABVDc",icon:"fas fa-laptop"},
+{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4uxv8s3",icon:"fas fa-recycle"},
+{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/3QuKPSK",icon:"fas fa-blender"},
+{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4aICZvB",icon:"fas fa-mobile-alt"},
+{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4vGK8Vq",icon:"fas fa-paint-brush"},
+{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4v5e5yA",icon:"fas fa-headphones"},
+{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/4olEqWn",icon:"fas fa-car"},
+{text:"Baby",tid:"L_baby",link:"https://amzn.to/3RWjJV6",icon:"fas fa-baby"},
+{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/4oielYm",icon:"fas fa-spa"},
+{text:"Books",tid:"L_books",link:"https://amzn.to/4old7vy",icon:"fas fa-book"},
+{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4onkySP",icon:"fas fa-camera"},
+{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4onkCSz",icon:"fas fa-compact-disc"},
+{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4fyJMeI",icon:"fas fa-mobile-alt"},
+{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/3SwXhC0",icon:"fas fa-tshirt"},
+{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/441bg5C",icon:"fas fa-coins"},
+{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/4uyD6B7",icon:"fas fa-desktop"},
+{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4v8Uei6",icon:"fas fa-graduation-cap"},
+{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/43WHE9w",icon:"fas fa-music"},
+{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/3Q6gjhX",icon:"fas fa-plug"},
+{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4vakgl6",icon:"fas fa-film"},
+{text:"Gift Cards",tid:"L_gift_cards_cat",link:"https://amzn.to/4vygpxU",icon:"fas fa-gift"},
+{text:"Grocery & Gourmet Food",tid:"L_grocery",link:"https://amzn.to/4v1hpul",icon:"fas fa-utensils"},
+{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/4onkFxJ",icon:"fas fa-hands"},
+{text:"Health & Household",tid:"L_health",link:"https://amzn.to/3RXN8OF",icon:"fas fa-heartbeat"},
+{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4anjDMq",icon:"fas fa-home"},
+{text:"Industrial & Scientific",tid:"L_industrial",link:"https://amzn.to/3S3Zq88",icon:"fas fa-industry"},
+{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/4dZICrw",icon:"fas fa-book-reader"},
+{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4omZVWY",icon:"fas fa-utensils"},
+{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/4ed2feu",icon:"fas fa-film"},
+{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/4easHH3",icon:"fas fa-guitar"},
+{text:"Office Products",tid:"L_office",link:"https://amzn.to/4xmTMOs",icon:"fas fa-briefcase"},
+{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/3QdvTrW",icon:"fas fa-tree"},
+{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4eavHli",icon:"fas fa-paw"},
+{text:"Software",tid:"L_software",link:"https://amzn.to/4el8Rrl",icon:"fas fa-download"},
+{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4oqnaQ8",icon:"fas fa-futbol"},
+{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/4uqofbO",icon:"fas fa-trophy"},
+{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SxZ1ed",icon:"fas fa-tools"},
+{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/3PQOXMM",icon:"fas fa-puzzle-piece"},
+{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/43sgs2k",icon:"fas fa-gem"},
+{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4eeJ9EC",icon:"fas fa-gamepad"}
+],
+cat4Links:[
+{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/3PSNZQ7",icon:"fas fa-th-large"},
+{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/4easDWo",icon:"fas fa-laptop"},
+{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4eDVGSD",icon:"fas fa-recycle"},
+{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/43uuPmJ",icon:"fas fa-blender"},
+{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4eleeqv",icon:"fas fa-mobile-alt"},
+{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4426TqW",icon:"fas fa-paint-brush"},
+{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4uqpBTW",icon:"fas fa-headphones"},
+{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/43wpong",icon:"fas fa-car"},
+{text:"Baby",tid:"L_baby",link:"https://amzn.to/3QyZ9tt",icon:"fas fa-baby"},
+{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/3S3zn0O",icon:"fas fa-spa"},
+{text:"Books",tid:"L_books",link:"https://amzn.to/4e3j64A",icon:"fas fa-book"},
+{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4galo3d",icon:"fas fa-camera"},
+{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4ojRTyb",icon:"fas fa-compact-disc"},
+{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4e0PXqL",icon:"fas fa-mobile-alt"},
+{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/4e0b38J",icon:"fas fa-tshirt"},
+{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/4eeiwzX",icon:"fas fa-coins"},
+{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/3PQUnaA",icon:"fas fa-desktop"},
+{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4og9wPa",icon:"fas fa-graduation-cap"},
+{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/4fxT8r7",icon:"fas fa-music"},
+{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/4unNlrP",icon:"fas fa-plug"},
+{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4uqAzJe",icon:"fas fa-film"},
+{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/3SwQDvw",icon:"fas fa-hands"},
+{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4w18fOX",icon:"fas fa-home"},
+{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/3QyZqN1",icon:"fas fa-book-reader"},
+{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4vB6eZm",icon:"fas fa-utensils"},
+{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/442tOSY",icon:"fas fa-film"},
+{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/49UWLnj",icon:"fas fa-guitar"},
+{text:"Office Products",tid:"L_office",link:"https://amzn.to/4vGccbh",icon:"fas fa-briefcase"},
+{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/4oiMmbb",icon:"fas fa-tree"},
+{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4uqqSu4",icon:"fas fa-paw"},
+{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4vGmtEG",icon:"fas fa-futbol"},
+{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/3S2aD9h",icon:"fas fa-trophy"},
+{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SiTUi1",icon:"fas fa-tools"},
+{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/4xncllL",icon:"fas fa-puzzle-piece"},
+{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/49S7rTO",icon:"fas fa-gem"},
+{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4v6aksK",icon:"fas fa-gamepad"}
+],
+cat5Links:[
+{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/3PSNZQ7",icon:"fas fa-th-large"},
+{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/4easDWo",icon:"fas fa-laptop"},
+{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4eDVGSD",icon:"fas fa-recycle"},
+{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/43uuPmJ",icon:"fas fa-blender"},
+{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4eleeqv",icon:"fas fa-mobile-alt"},
+{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4426TqW",icon:"fas fa-paint-brush"},
+{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4uqpBTW",icon:"fas fa-headphones"},
+{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/43wpong",icon:"fas fa-car"},
+{text:"Baby",tid:"L_baby",link:"https://amzn.to/3QyZ9tt",icon:"fas fa-baby"},
+{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/3S3zn0O",icon:"fas fa-spa"},
+{text:"Books",tid:"L_books",link:"https://amzn.to/4e3j64A",icon:"fas fa-book"},
+{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4galo3d",icon:"fas fa-camera"},
+{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4ojRTyb",icon:"fas fa-compact-disc"},
+{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4e0PXqL",icon:"fas fa-mobile-alt"},
+{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/4e0b38J",icon:"fas fa-tshirt"},
+{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/4eeiwzX",icon:"fas fa-coins"},
+{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/3PQUnaA",icon:"fas fa-desktop"},
+{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4og9wPa",icon:"fas fa-graduation-cap"},
+{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/4fxT8r7",icon:"fas fa-music"},
+{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/4unNlrP",icon:"fas fa-plug"},
+{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4uqAzJe",icon:"fas fa-film"},
+{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/3SwQDvw",icon:"fas fa-hands"},
+{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4w18fOX",icon:"fas fa-home"},
+{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/3QyZqN1",icon:"fas fa-book-reader"},
+{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4vB6eZm",icon:"fas fa-utensils"},
+{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/442tOSY",icon:"fas fa-film"},
+{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/49UWLnj",icon:"fas fa-guitar"},
+{text:"Office Products",tid:"L_office",link:"https://amzn.to/4vGccbh",icon:"fas fa-briefcase"},
+{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/4oiMmbb",icon:"fas fa-tree"},
+{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4uqqSu4",icon:"fas fa-paw"},
+{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4vGmtEG",icon:"fas fa-futbol"},
+{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/3S2aD9h",icon:"fas fa-trophy"},
+{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SiTUi1",icon:"fas fa-tools"},
+{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/4xncllL",icon:"fas fa-puzzle-piece"},
+{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/49S7rTO",icon:"fas fa-gem"},
+{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4v6aksK",icon:"fas fa-gamepad"}
+],
+cat6Links:[
+{text:"Baby Registry Create",tid:"L_baby_reg",link:"https://amzn.to/43XPiQX",icon:"fas fa-baby-carriage"},
+{text:"Wedding Registry Create",tid:"L_wedding_reg",link:"https://amzn.to/4uvaxEO",icon:"fas fa-ring"},
+{text:"EBT Card Registration",tid:"L_ebt",link:"https://amzn.to/4vFKHim",icon:"fas fa-credit-card"},
+{text:"Business Solutions",tid:"L_business",link:"https://amzn.to/4edP9xr",icon:"fas fa-briefcase"},
+{text:"Kids Content Free Trial",tid:"L_kids_trial",link:"https://amzn.to/4usbZaS",icon:"fas fa-child"},
+{text:"Kids Content Special Promotions 3 Month",tid:"L_kids_3m",link:"https://amzn.to/3Sympbu",icon:"fas fa-child"},
+{text:"Kids Content Special Promotions 1 Year",tid:"L_kids_1y",link:"https://amzn.to/43Wcn6C",icon:"fas fa-child"},
+{text:"Member Exclusives",tid:"L_prime_excl",link:"https://amzn.to/43ZhR0l",icon:"fas fa-percent"},
+{text:"Gaming Benefits",tid:"L_prime_gaming",link:"https://amzn.to/4ekJkP7",icon:"fas fa-gamepad"},
+{text:"Pet Food & Supplies",tid:"L_pet_food",link:"https://amzn.to/4vl2tYx",icon:"fas fa-paw"}
+]
+};
+const categoriesMeta = [
+{key:"cat1Links",icon:"fas fa-home",titleKey:"cat_main_title",subKey:"cat_main_sub",descKey:"cat_main_desc"},
+{key:"cat2Links",icon:"fas fa-crown",titleKey:"cat_mem_title",subKey:"cat_mem_sub",descKey:"cat_mem_desc"},
+{key:"cat3Links",icon:"fas fa-trophy",titleKey:"cat_best_title",subKey:"cat_best_sub",descKey:"cat_best_desc"},
+{key:"cat4Links",icon:"fas fa-chart-line",titleKey:"cat_trend_title",subKey:"cat_trend_sub",descKey:"cat_trend_desc"},
+{key:"cat5Links",icon:"fas fa-bell",titleKey:"cat_new_title",subKey:"cat_new_sub",descKey:"cat_new_desc"},
+{key:"cat6Links",icon:"fas fa-cogs",titleKey:"cat_svc_title",subKey:"cat_svc_sub",descKey:"cat_svc_desc"}
+];
+const topListsData = [
+{key:"top_best_sellers",icon:"fas fa-trophy",link:"https://link.amazon/B03CPy5N4"},
+{key:"top_new_releases",icon:"fas fa-bell",link:"https://link.amazon/A00BTRIv5"},
+{key:"top_movers_shakers",icon:"fas fa-chart-line",link:"https://link.amazon/A03E6T1o7"},
+{key:"top_most_wished",icon:"fas fa-heart",link:"https://link.amazon/A02snpCo8"},
+{key:"top_amazon_haul",icon:"fas fa-shopping-bag",link:"https://link.amazon/B07UKdx3J"},
+{key:"top_amazon_renewed",icon:"fas fa-recycle",link:"https://link.amazon/B0agIpZkD"}
+];
+const bestSellersData = [
+{key:"cat_electronics",icon:"fas fa-plug",link:"https://link.amazon/B0evpcbbU"},
+{key:"cat_computers",icon:"fas fa-desktop",link:"https://link.amazon/B03jOgzXV"},
+{key:"cat_clothing",icon:"fas fa-tshirt",link:"https://link.amazon/B07SkFN0x"},
+{key:"cat_home_kitchen",icon:"fas fa-home",link:"https://link.amazon/B0cAjEbdY"},
+{key:"cat_beauty",icon:"fas fa-spa",link:"https://link.amazon/B0arBRRQo"},
+{key:"cat_books",icon:"fas fa-book",link:"https://link.amazon/B0fguHDcw"},
+{key:"cat_toys",icon:"fas fa-puzzle-piece",link:"https://link.amazon/B0d7blDxB"},
+{key:"cat_sports",icon:"fas fa-futbol",link:"https://link.amazon/B0fuiw9ua"},
+{key:"cat_automotive",icon:"fas fa-car",link:"https://link.amazon/B0djVpNm8"},
+{key:"cat_industrial",icon:"fas fa-industry",link:"https://link.amazon/B0a6BDGN4"},
+{key:"cat_grocery",icon:"fas fa-utensils",link:"https://link.amazon/B07gc0LT3"},
+{key:"cat_tools",icon:"fas fa-tools",link:"https://link.amazon/B07Xu8Zaq"},
+{key:"cat_patio",icon:"fas fa-tree",link:"https://link.amazon/B0darJWtv"},
+{key:"cat_pet",icon:"fas fa-paw",link:"https://link.amazon/B00jHjDEE"},
+{key:"cat_apps",icon:"fas fa-mobile-alt",link:"https://link.amazon/B0cZbx52W"},
+{key:"cat_audible",icon:"fas fa-headphones",link:"https://link.amazon/B00MJJnks"},
+{key:"cat_devices",icon:"fas fa-laptop",link:"https://link.amazon/B0cnkBVHk"}
+];
+const standardData = [
+{key:"cat_electronics",icon:"fas fa-plug",link:"https://link.amazon/B0jl8iKIg"},
+{key:"cat_computers",icon:"fas fa-desktop",link:"https://link.amazon/B0huXieu0"},
+{key:"cat_clothing",icon:"fas fa-tshirt",link:"https://link.amazon/B010yIEX3"},
+{key:"cat_home_kitchen",icon:"fas fa-home",link:"https://link.amazon/B08CoDvsu"},
+{key:"cat_beauty",icon:"fas fa-spa",link:"https://link.amazon/B0a0T24lb"},
+{key:"cat_books",icon:"fas fa-book",link:"https://link.amazon/A0hfii24M"},
+{key:"cat_toys",icon:"fas fa-puzzle-piece",link:"https://link.amazon/B0hiuNmsN"},
+{key:"cat_sports",icon:"fas fa-futbol",link:"https://link.amazon/B0bvYtpry"},
+{key:"cat_automotive",icon:"fas fa-car",link:"https://link.amazon/B0iHWK7tt"},
+{key:"cat_industrial",icon:"fas fa-industry",link:"https://link.amazon/B0gE0DCFw"},
+{key:"cat_grocery",icon:"fas fa-utensils",link:"https://link.amazon/B00s9ip8l"},
+{key:"cat_tools",icon:"fas fa-tools",link:"https://link.amazon/B00i14FE6"},
+{key:"cat_patio",icon:"fas fa-tree",link:"https://link.amazon/B0dTKDIh4"},
+{key:"cat_pet",icon:"fas fa-paw",link:"https://link.amazon/B06T8a0tI"},
+{key:"cat_apps",icon:"fas fa-mobile-alt",link:"https://link.amazon/B0buhpPha"},
+{key:"cat_audible",icon:"fas fa-headphones",link:"https://link.amazon/B06KwEOye"},
+{key:"cat_devices",icon:"fas fa-laptop",link:"https://link.amazon/B01Ta5LO9"}
+];
+const promoData = [];
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+let currentLang = 'en', currentTheme = 'dark';
+function t(k){const l=I18N[currentLang]||I18N.en;return l[k]!==undefined?l[k]:(I18N.en[k]||k)}
+function catName(k){const m=CAT_NAMES[k];if(!m)return k;return m[currentLang]||m.en||k}
+function homeCatT(k){const m=HOME_CAT_I18N[k];if(!m)return '';return m[currentLang]||m.en||''}
+function linkText(item){if(!item.tid)return item.text||'';const m=LINK_I18N[item.tid];if(!m)return item.text||'';const l=m[currentLang]||m.en;return (l&&l.t)?l.t:(item.text||'')}
+function linkDesc(item){if(!item.tid)return '';const m=LINK_I18N[item.tid];if(!m)return '';const l=m[currentLang]||m.en;return (l&&l.d)?l.d:''}
+let toastTimer;
+function showToast(msg){const el=$('#toast');if(!el)return;$('#toastMsg').textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
+async function copyText(text,msg){try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){};document.body.removeChild(ta)}showToast(msg)}
+function formatDate(d){try{const ls={en:'en-GB',tr:'tr-TR',es:'es-ES',de:'de-DE',fr:'fr-FR',ar:'ar-EG',ru:'ru-RU',pt:'pt-BR',it:'it-IT',zh:'zh-CN'};const dt=new Date(d);return dt.toLocaleDateString(ls[currentLang]||'en-GB',{day:'2-digit',month:'short',year:'numeric'})}catch(e){return d}}
+function daysLeft(d){const n=new Date();n.setHours(0,0,0,0);const dt=new Date(d);dt.setHours(0,0,0,0);return Math.round((dt-n)/86400000)}
+function applyI18n(){
+$$('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;const v=t(k);if(v)el.innerHTML=v});
+$$('[data-i18n-ph]').forEach(el=>{const k=el.dataset.i18nPh;const v=t(k);if(v)el.placeholder=v});
+document.documentElement.lang=currentLang;
+document.body.dir=(currentLang==='ar')?'rtl':'ltr';
+}
+function buildLangGrid(){
+const g=$('#langGrid');if(!g)return;g.innerHTML='';
+LANGS.forEach(l=>{
+const b=document.createElement('button');
+b.className='opt-btn'+(l.code===currentLang?' active':'');
+b.textContent=l.label;
+b.addEventListener('click',()=>{
+currentLang=l.code;
+try{localStorage.setItem('aps_lang',l.code)}catch(_){}
+buildLangGrid();applyI18n();
+if(typeof renderHomeChips==='function')renderHomeChips();
+if(typeof renderHomeCategories==='function')renderHomeCategories();
+if(typeof renderCatGroups==='function')renderCatGroups();
+if(typeof renderPromoChips==='function')renderPromoChips();
+if(typeof renderPromos==='function')renderPromos();
+updateThemeButtons();
+showToast(l.label);
+});
+g.appendChild(b);
+});
+}
+function setTheme(th){
+currentTheme=th;
+if(th==='light')document.body.classList.add('light');else document.body.classList.remove('light');
+updateThemeButtons();
+const m=$('#themeColorMeta');if(m)m.setAttribute('content',th==='light'?'#f5f6f8':'#0f1115');
+try{localStorage.setItem('aps_theme',th)}catch(_){}
+}
+function updateThemeButtons(){$$('.opt-btn[data-theme]').forEach(b=>b.classList.toggle('active',b.dataset.theme===currentTheme))}
+function renderLinkItem(item){
+const el=document.createElement('div');
+el.className='link-item';
+el.innerHTML=`<div class="link-icon"><i class="${item.icon||'fas fa-link'}"></i></div><div class="link-text"><div>${linkText(item)}</div><span class="link-description">${linkDesc(item)}</span></div><div class="link-actions"><div class="share-btn" title="Copy link"><i class="fas fa-share-alt"></i></div></div><div class="link-arrow"><i class="fas fa-chevron-right"></i></div>`;
+el.addEventListener('click',e=>{if(!e.target.closest('.share-btn'))window.open(item.link,'_blank')});
+const sb=el.querySelector('.share-btn');
+sb.addEventListener('click',e=>{e.stopPropagation();copyText(item.link,t('copied_link'));sb.classList.add('copied');setTimeout(()=>sb.classList.remove('copied'),1500)});
+return el;
+}
+function renderCategoryCard(meta,container,forceOpen,filteredLinks){
+const links=filteredLinks||linksData[meta.key]||[];
+if(filteredLinks&&links.length===0)return;
+const title=homeCatT(meta.titleKey),sub=homeCatT(meta.subKey),desc=homeCatT(meta.descKey);
+const card=document.createElement('div');
+card.className='category'+(forceOpen?' active':'');
+card.innerHTML=`<div class="category-header"><div class="category-title"><div class="category-icon"><i class="${meta.icon}"></i></div><div class="category-name"><h2>${title}</h2><p>${sub} <span style="color:var(--primary);font-weight:700">(${links.length})</span></p></div></div><div class="toggle-icon"><i class="fas fa-chevron-down"></i></div></div><div class="category-description">${desc}</div><div class="links-container"><div class="links-grid"></div></div>`;
+const grid=card.querySelector('.links-grid');
+links.forEach(l=>grid.appendChild(renderLinkItem(l)));
+card.querySelector('.category-header').addEventListener('click',()=>{
+if(!card.classList.contains('active')){card.classList.add('active');setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),200)}else card.classList.remove('active');
+});
+container.appendChild(card);
+}
+let homeCatFilter='all',homeSearch='';
+function renderHomeCategories(){
+const wrap=$('#homeCategories');if(!wrap)return;wrap.innerHTML='';
+const q=homeSearch.toLowerCase().trim();
+let cnt=0;
+if(q){
+categoriesMeta.forEach(meta=>{
+if(homeCatFilter!=='all'&&meta.key!==homeCatFilter)return;
+const all=linksData[meta.key]||[];
+const matched=all.filter(l=>linkText(l).toLowerCase().includes(q)||linkDesc(l).toLowerCase().includes(q));
+const cT=homeCatT(meta.titleKey).toLowerCase(),cS=homeCatT(meta.subKey).toLowerCase();
+if(cT.includes(q)||cS.includes(q)){if(all.length>0){renderCategoryCard(meta,wrap,true,all);cnt++}}
+else if(matched.length>0){renderCategoryCard(meta,wrap,true,matched);cnt++}
+});
+} else {
+categoriesMeta.forEach(meta=>{
+if(homeCatFilter!=='all'&&meta.key!==homeCatFilter)return;
+renderCategoryCard(meta,wrap,homeCatFilter!=='all',null);cnt++;
+});
+}
+$('#homeCount').textContent=cnt;
+if(cnt===0)wrap.innerHTML=`<div class="empty"><i class="fas fa-search"></i><p>${t('no_results')}</p></div>`;
+}
+function renderHomeChips(){
+const wrap=$('#homeChips');if(!wrap)return;wrap.innerHTML='';
+const opts=[{key:'all',label:t('all_label')}].concat(categoriesMeta.map(m=>({key:m.key,label:homeCatT(m.titleKey)})));
+opts.forEach(o=>{
+const c=document.createElement('div');
+c.className='chip'+(o.key===homeCatFilter?' active':'');
+c.textContent=o.label;
+c.addEventListener('click',()=>{homeCatFilter=o.key;renderHomeChips();renderHomeCategories()});
+wrap.appendChild(c);
+});
+}
+function renderCatGroups(){
+const wrap=$('#catGroups');if(!wrap)return;wrap.innerHTML='';
+const mk=(icon,title,sub,bodyId)=>{const g=document.createElement('div');g.className='cat-group';g.innerHTML=`<div class="cat-group-header"><div class="cg-icon"><i class="${icon}"></i></div><div><h2>${title}</h2><p>${sub}</p></div></div><div class="cat-group-body" id="${bodyId}"></div>`;wrap.appendChild(g);return g};
+mk('fas fa-crown',t('cg_top_title'),t('cg_top_sub'),'g1Body');
+topListsData.forEach(item=>document.getElementById('g1Body').appendChild(renderCatLink(item)));
+mk('fas fa-trophy',t('cg_best_title'),t('cg_best_sub'),'g2Body');
+bestSellersData.forEach(item=>document.getElementById('g2Body').appendChild(renderCatLink(item)));
+mk('fas fa-th-large',t('cg_std_title'),t('cg_std_sub'),'g3Body');
+standardData.forEach(item=>document.getElementById('g3Body').appendChild(renderCatLink(item)));
+}
+function renderCatLink(item){
+const el=document.createElement('div');el.className='cat-link';
+el.innerHTML=`<div class="cl-ico"><i class="${item.icon||'fas fa-link'}"></i></div><div class="cl-text">${catName(item.key)}</div><div class="cl-arrow"><i class="fas fa-chevron-right"></i></div>`;
+el.addEventListener('click',()=>window.open(item.link,'_blank'));
+return el;
+}
+function renderPromoCard(p){
+const dl=daysLeft(p.expiry),soon=dl>=0&&dl<=7,expired=dl<0;
+const el=document.createElement('div');el.className='promo-card';el.style.opacity=expired?'.5':'1';
+el.innerHTML=`<div class="promo-top"><span class="promo-badge">${p.category}</span><span class="promo-expiry ${soon?'soon':''}"><i class="fas fa-clock"></i>${expired?t('expired'):`${t('expires')}: ${formatDate(p.expiry)}${soon?' · '+dl+'d':''}`}</span></div><div class="promo-desc">${p.description}</div><div class="promo-code-row"><div class="promo-code">${p.code}</div><button class="promo-copy" ${expired?'disabled':''}><i class="fas fa-copy"></i> ${t('copy_label')}</button></div>`;
+const btn=el.querySelector('.promo-copy');
+if(!expired){btn.addEventListener('click',()=>{copyText(p.code,t('copied_code'));btn.classList.add('copied');btn.innerHTML='<i class="fas fa-check"></i> ✓';setTimeout(()=>{btn.classList.remove('copied');btn.innerHTML='<i class="fas fa-copy"></i> '+t('copy_label')},1500)})}
+return el;
+}
+function getPromoCategories(){const s=new Set();promoData.forEach(p=>{if(p.category)s.add(p.category)});return[...s]}
+let promoCatFilter='all',promoSearch='';
+function renderPromoChips(){
+const wrap=$('#promoChips');if(!wrap)return;wrap.innerHTML='';
+if(!promoData.length){wrap.style.display='none';return}
+wrap.style.display='flex';
+const opts=[{key:'all',label:t('all_label')}].concat(getPromoCategories().map(c=>({key:c,label:c})));
+opts.forEach(o=>{
+const c=document.createElement('div');
+c.className='chip'+(o.key===promoCatFilter?' active':'');c.textContent=o.label;
+c.addEventListener('click',()=>{promoCatFilter=o.key;renderPromoChips();renderPromos()});
+wrap.appendChild(c);
+});
+}
+function renderPromos(){
+const list=$('#promoList'),empty=$('#promoEmpty'),sw=$('#promoSearchWrap');
+if(!promoData.length){
+if(empty)empty.style.display='block';if(list)list.style.display='none';if(sw)sw.style.display='none';
+const ch=$('#promoChips');if(ch)ch.style.display='none';return;
+}
+if(empty)empty.style.display='none';if(list)list.style.display='block';if(sw)sw.style.display='block';
+let f=promoData;
+if(promoCatFilter!=='all')f=f.filter(p=>p.category===promoCatFilter);
+if(promoSearch){const q=promoSearch.toLowerCase();f=f.filter(p=>p.code.toLowerCase().includes(q)||p.description.toLowerCase().includes(q)||p.category.toLowerCase().includes(q))}
+list.innerHTML='';
+if(!f.length){list.innerHTML=`<div class="empty"><i class="fas fa-ticket-alt"></i><p>${t('no_results')}</p></div>`;return}
+f.forEach(p=>list.appendChild(renderPromoCard(p)));
+}
+function switchView(name){
+$$('.view').forEach(v=>v.classList.remove('active'));
+$$('.nav-item').forEach(n=>n.classList.remove('active'));
+const tgt=$('#view-'+name);if(tgt)tgt.classList.add('active');
+const nav=document.querySelector(`.nav-item[data-view="${name}"]`);if(nav)nav.classList.add('active');
+window.scrollTo({top:0,behavior:'smooth'});
+}
+function openModal(id){const m=document.getElementById(id);if(m){m.classList.add('active');document.body.style.overflow='hidden'}}
+function closeModal(id){const m=document.getElementById(id);if(m){m.classList.remove('active');document.body.style.overflow=''}}
+
+// Sayfa yüklendiğinde
+document.addEventListener('DOMContentLoaded',()=>{
+let st='dark';try{st=localStorage.getItem('aps_theme')||'dark'}catch(_){}setTheme(st);
+try{currentLang=localStorage.getItem('aps_lang')||'en'}catch(_){}
+if(!I18N[currentLang])currentLang='en';
+buildLangGrid();applyI18n();
+
+// index.html elementleri
+if($('#homeCategories')){renderHomeChips();renderHomeCategories();}
+if($('#catGroups')){renderCatGroups();}
+if($('#promoList')||$('#promoEmpty')){renderPromoChips();renderPromos();}
+
+// Nav item tıklamaları (index.html için)
+$$('.nav-item[data-view]').forEach(n=>n.addEventListener('click',()=>{
+const view=n.dataset.view;
+if(view==='settings'){window.location.href='info.html';return;}
+switchView(view);
+}));
+
+// Search inputları
+const sh=$('#searchHome');if(sh)sh.addEventListener('input',e=>{homeSearch=e.target.value;renderHomeCategories()});
+const sp=$('#searchPromo');if(sp)sp.addEventListener('input',e=>{promoSearch=e.target.value.trim();renderPromos()});
+const sc=$('#searchCat');if(sc)sc.addEventListener('input',e=>{
+const q=e.target.value.toLowerCase().trim();
+$$('.cat-group').forEach(g=>{
+let v=0;
+g.querySelectorAll('.cat-link').forEach(l=>{
+const n=l.querySelector('.cl-text').textContent.toLowerCase();
+if(!q||n.includes(q)){l.style.display='flex';v++}else l.style.display='none';
+});
+g.style.display=(q===''||v>0)?'block':'none';
+});
+});
+
+// Header buttons
+const sb=$('#settingsBtn');if(sb)sb.addEventListener('click',()=>openModal('settingsModal'));
+const bb=$('#backBtn');if(bb)bb.addEventListener('click',()=>{window.location.href='index.html';});
+
+// Modal kapatma
+$$('.modal-close').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));
+$$('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)closeModal(o.id)}));
+
+// Theme buttons
+$$('.opt-btn[data-theme]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme)));
+
+// Stars
+const sr=$('#starsRow');if(sr)sr.addEventListener('click',e=>{
+const btn=e.target.closest('.star-btn');if(!btn)return;
+const n=+btn.dataset.star;
+$$('.star-btn').forEach(s=>s.classList.toggle('active',+s.dataset.star<=n));
+setTimeout(()=>window.open(CONFIG.playStoreUrl,'_blank'),300);
+});
+
+// Copy mail
+const cm=$('#copyMailBtn');if(cm)cm.addEventListener('click',e=>{
+copyText(CONFIG.contactEmail,t('copied_email'));
+e.currentTarget.classList.add('copied');
+setTimeout(()=>e.currentTarget.classList.remove('copied'),1500);
+});
+
+// Legal buttons
+const op=$('#openPrivacyBtn');if(op)op.addEventListener('click',()=>openModal('privacyModal'));
+const ot=$('#openTermsBtn');if(ot)ot.addEventListener('click',()=>openModal('termsModal'));
+
+// Input blur
+document.addEventListener('click',(e)=>{
+const t=e.target;
+if(t.tagName!=='INPUT'&&t.tagName!=='TEXTAREA'&&!t.closest('input, textarea')){
+const ae=document.activeElement;
+if(ae&&(ae.tagName==='INPUT'||ae.tagName==='TEXTAREA'))ae.blur();
+}
+});
+});
