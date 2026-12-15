@@ -79,7 +79,7 @@ L_cell_phones:{en:{t:"Cell Phones & Accessories",d:"Phone accessories - Cases, c
 L_clothing:{en:{t:"Clothing, Shoes & Jewelry",d:"Fashion items - Trendy styles"},tr:{t:"Giyim, Ayakkabı & Takı",d:"Moda ürünleri"},es:{t:"Ropa, zapatos y joyas",d:"Artículos de moda"},de:{t:"Kleidung, Schuhe & Schmuck",d:"Mode-Artikel"},fr:{t:"Vêtements, chaussures et bijoux",d:"Articles de mode"},ar:{t:"الملابس والأحذية والمجوهرات",d:"منتجات الأزياء"},ru:{t:"Одежда, обувь и украшения",d:"Модные товары"},pt:{t:"Roupas, sapatos e joias",d:"Itens de moda"},it:{t:"Abbigliamento, scarpe e gioielli",d:"Articoli di moda"},zh:{t:"服装、鞋子和珠宝",d:"时尚产品"}},
 L_coins:{en:{t:"Collectible Coins",d:"Rare coins - Collector finds"},tr:{t:"Koleksiyon Paraları",d:"Nadir paralar"},es:{t:"Monedas de colección",d:"Monedas raras"},de:{t:"Sammlermünzen",d:"Seltene Münzen"},fr:{t:"Pièces de collection",d:"Pièces rares"},ar:{t:"العملات النادرة",d:"عملات نادرة"},ru:{t:"Коллекционные монеты",d:"Редкие монеты"},pt:{t:"Moedas de coleção",d:"Moedas raras"},it:{t:"Monete da collezione",d:"Monete rare"},zh:{t:"收藏硬币",d:"稀有硬币"}},
 L_computers:{en:{t:"Computers & Accessories",d:"Computer products - Laptops, accessories"},tr:{t:"Bilgisayarlar & Aksesuarlar",d:"Bilgisayar ürünleri"},es:{t:"Computadoras y accesorios",d:"Productos de computadora"},de:{t:"Computer & Zubehör",d:"Computer-Produkte"},fr:{t:"Ordinateurs et accessoires",d:"Produits informatiques"},ar:{t:"أجهزة الكمبيوتر والملحقات",d:"منتجات الكمبيوتر"},ru:{t:"Компьютеры и аксессуары",d:"Компьютерные товары"},pt:{t:"Computadores e acessórios",d:"Produtos de informática"},it:{t:"Computer e accessori",d:"Prodotti informatici"},zh:{t:"电脑及配件",d:"电脑产品"}},
-L_digital_edu:{en:{t:"Digital Educational Resources",d:"Learning materials - Educational"},tr:{t:"Dijital Eğitim Kaynakları",d:"Öğrenme materyalleri"},es:{t:"Recursos educativos digitales",d:"Materiales de aprendizaje"},de:{t:"Digitale Bildungsressourcen",d:"Lernmaterialien"},fr:{t:"Ressources éducatives numériques",d:"Matériel pédagogique"},ar:{t:"الموارد التعليمية الرقمية",d:"مواد تعليمية"},ru:{t:"Цифровые образовательные ресурсы",d:"Учебные материалы"},pt:{t:"Recursos educacionais digitais",d:"Materiais de aprendizagem"},it:{t:"Risorse educative digitali",d:"Materiali didattici"},zh:{t:"数字教育资源",d:"学习材料"}},
+L_digital_edu:{en:{t:"Digital Educational Resources",d:"Learning materials - Educational"},tr:{t:"Dijital Eğitim Kaynakları",d:"Öğrenme materyalleri"},es:{t:"Recursos educativos digitales",d:"Materiales de aprendizaje"},de:{t:"Digitale Bildungsressourcen",d:"Lernmaterialien"},fr:{t:"Ressources éducatives numériques",d:"Matériel pédagogique"},ar:{t:"الموارد التعليمية الرقمية",d:"مواد تعليمية"},ru:{t:"Цифровые образовательные ресурсы",d:"Учебные материалы"},pt:{t:"Recursos educacionais digitais",d:"Materiais de aprendizagem"},it:{t:"Risorse educazionali digitali",d:"Materiali didattici"},zh:{t:"数字教育资源",d:"学习材料"}},
 L_digital_music:{en:{t:"Digital Music",d:"Digital music - New releases"},tr:{t:"Dijital Müzik",d:"Dijital müzik"},es:{t:"Música digital",d:"Música digital"},de:{t:"Digitale Musik",d:"Digitale Musik"},fr:{t:"Musique numérique",d:"Musique numérique"},ar:{t:"الموسيقى الرقمية",d:"موسيقى رقمية"},ru:{t:"Цифровая музыка",d:"Цифровая музыка"},pt:{t:"Música digital",d:"Música digital"},it:{t:"Musica digitale",d:"Musica digitale"},zh:{t:"数字音乐",d:"数字音乐"}},
 L_electronics:{en:{t:"Electronics",d:"Electronics - Gadgets galore"},tr:{t:"Elektronik",d:"Elektronik - Bolca gadget"},es:{t:"Electrónica",d:"Electrónica"},de:{t:"Elektronik",d:"Elektronik"},fr:{t:"Électronique",d:"Électronique"},ar:{t:"الإلكترونيات",d:"إلكترونيات"},ru:{t:"Электроника",d:"Электроника"},pt:{t:"Eletrônicos",d:"Eletrônicos"},it:{t:"Elettronica",d:"Elettronica"},zh:{t:"电子产品",d:"电子产品"}},
 L_ent_collectibles:{en:{t:"Entertainment Collectibles",d:"Entertainment - Movies, games"},tr:{t:"Eğlence Koleksiyonları",d:"Eğlence"},es:{t:"Coleccionables de entretenimiento",d:"Entretenimiento"},de:{t:"Entertainment-Sammlerstücke",d:"Unterhaltung"},fr:{t:"Objets de collection",d:"Divertissement"},ar:{t:"مقتنيات الترفيه",d:"الترفيه"},ru:{t:"Коллекционное",d:"Развлечения"},pt:{t:"Colecionáveis de entretenimento",d:"Entretenimento"},it:{t:"Collezionabili intrattenimento",d:"Intrattenimento"},zh:{t:"娱乐收藏品",d:"娱乐"}},
@@ -149,435 +149,8 @@ cat_trend_desc:{en:"<p><strong>What We See:</strong> Rising trends show viral pr
 cat_new_desc:{en:"<p><strong>Be the First:</strong> Our team checks new releases before anyone else.</p>",tr:"<p><strong>İlk Siz Olun:</strong> Ekibimiz yeni çıkanları herkesten önce kontrol eder.</p>",es:"<p><strong>Sé el primero:</strong> Revisamos novedades antes.</p>",de:"<p><strong>Sei der Erste:</strong> Neuheiten zuerst prüfen.</p>",fr:"<p><strong>Soyez le premier :</strong> Nouveautés vérifiées.</p>",ar:"<p><strong>كن الأول:</strong> نتحقق أولًا.</p>",ru:"<p><strong>Будьте первым:</strong> Проверяем новинки.</p>",pt:"<p><strong>Seja o primeiro:</strong> Verificamos antes.</p>",it:"<p><strong>Primo:</strong> Verifichiamo prima.</p>",zh:"<p><strong>抢先：</strong> 我们首先检查。</p>"},
 cat_svc_desc:{en:"<p><strong>Hidden Gems:</strong> These services are often overlooked but incredibly useful.</p>",tr:"<p><strong>Gizli Mücevherler:</strong> Bu hizmetler gözden kaçar ama çok kullanışlıdır.</p>",es:"<p><strong>Joyas ocultas:</strong> Servicios útiles.</p>",de:"<p><strong>Versteckte Schätze:</strong> Nützliche Dienste.</p>",fr:"<p><strong>Trésors cachés :</strong> Services utiles.</p>",ar:"<p><strong>جواهر خفية:</strong> خدمات مفيدة.</p>",ru:"<p><strong>Скрытые жемчужины:</strong> Полезные сервисы.</p>",pt:"<p><strong>Joias ocultas:</strong> Serviços úteis.</p>",it:"<p><strong>Gemme nascoste:</strong> Servizi utili.</p>",zh:"<p><strong>隐藏宝藏：</strong> 有用服务。</p>"}
 };
-const I18N = {
-en:{
-nav_home:"Home",nav_cats:"Categories",nav_promos:"Promos",nav_settings:"Settings",
-hero_home_title:"Discount Opportunity Campaign Universe",hero_home_sub:"Smart Shopping Tips & Exclusive Campaigns",
-hero_cats_title:"Shop by Category",hero_cats_sub:"Browse all product categories.",
-hero_promos_title:"Promo & Discount Codes 🎁",hero_promos_sub:"Copy valid discount codes.",
-hero_about_title:"About Affiliate Product Showcase",hero_about_sub:"Everything you need to know.",
-search_home_ph:"Search in categories...",search_cat_ph:"Search category...",search_promo_ph:"Search code...",
-all_categories:"All Categories",
-welcome_title:"🛍️ Welcome to Discount Opportunity Campaign Universe",
-welcome_text:"We created this comprehensive shopping guide after years of experience in online retail and consumer behavior analysis. Our team works tirelessly to bring you the most relevant, up-to-date, and valuable shopping resources available. We believe that smart shopping should be accessible to everyone, which is why we've organized thousands of products and services into easy-to-navigate categories.",
-chk_title:"Verified Links",chk_text:"We verify every link to ensure you're directed to official products and services. No broken links, no redirects.",
-dly_title:"Daily Updates",dly_text:"Our team updates deals and promotions daily. We monitor thousands of products so you don't have to.",
-exc_title:"Exclusive Access",exc_text:"We've partnered with major platforms to bring you early access to sales and member-only discounts.",
-cur_title:"Curated Selection",cur_text:"We don't list everything - we curate only the best products based on real customer reviews and our own testing.",
-cs_title:"Coming Soon!",cs_text:"Promo & discount codes will be added very soon. Stay tuned!",cs_sub:"🔔 Follow us so you don't miss exclusive deals.",
-rate_title:"Rate the App",rate_text:"Enjoying the app? Give us a 5-star rating on Google Play — it helps us a lot!",rate_hint:"Tap a star to rate us on Google Play",
-contact_title:"Contact",contact_text:"Have questions, suggestions or feedback? Reach out to us anytime.",
-imp_title:"Important",imp_text:"<strong>Keep the app updated!</strong> To continue enjoying the latest deals, promo codes and features, please make sure you always use the most recent version of the app.",
-imp_sub:"We regularly improve the app with new features, bug fixes and updated content.",
-legal_title:"Legal",privacy_title:"Privacy Policy",terms_title:"Terms & Conditions",
-info_title:"Information",info_about_title:"About This Site",
-info_about_text:"We created this site to help shoppers discover the best products and services available online. Our team carefully selects and organizes links to various shopping platforms to make your experience easier and more enjoyable.",
-info_mission_title:"Our Mission: Helping You Find the Best Deals",
-info_mission_text:"Our primary goal is to help you discover the vast selection of products, services, and special offers available online. We curated these links to make your shopping experience more convenient and to highlight interesting campaigns and promotions you might otherwise miss.",
-info_how_title:"How We Help You Save",
-info_how_text:"• We organize extensive product catalogs into easy-to-navigate categories<br>• We highlight special promotions and limited-time offers<br>• We provide detailed descriptions to help you make informed decisions<br>• We showcase new releases and trending products<br>• We help you discover services you might not know about",
-info_price_title:"Price and Availability Information",
-info_price_text:"Product prices and availability change frequently and in real-time. The prices and product information shown on this site reflect data at the time of our last update. For the most current information, we recommend checking the official website of the respective platform before making a purchase.",
-info_acc_title:"Content Accuracy",info_acc_text:"The information provided on this site is for general shopping guidance purposes. Product features, prices, and campaign details may be changed by the respective platforms. We recommend always checking the official website for the most current information.",
-info_disc_title:"Disclaimer",info_disc_text:"The information on this site is provided for general shopping guidance. We do not provide recommendations or guarantees for any products or services. We recommend carefully reviewing product reviews and specifications before making purchasing decisions.",
-info_updated:"Last Updated:",
-aff_title:"Affiliate Disclosure",aff_text:"Some links in this app are affiliate links. If you purchase through them, we may earn a small commission at no extra cost to you. This helps keep the app free.",
-blog_sec_title:"Smart Shopping Secrets",
-blog_sec_intro:"Online shopping platforms offer millions of products and services, making them some of the world's largest online marketplaces. However, navigating this vast selection to find the best deals, staying updated on the right campaigns, and getting full value for your money requires a reliable guide.",
-blog_offer_title:"What This Guide Offers You",
-blog_offer_text:"• Learn all the advantages of membership programs<br>• Access the latest campaigns and discounts<br>• Discover best-selling products by category<br>• Utilize special services<br>• Get tips for safe and advantageous shopping",
-blog_sec_footer:"Below, you'll find official links, campaigns, and special services organized into categories. Expand any category to access all related links and detailed descriptions to enhance your shopping experience.",
-blog_all_title:"Everything You Need to Know About Shopping Services",
-bp1_title:"Membership: More Than Just Fast Shipping",
-bp1_text:"While most users know membership programs for their fast and free shipping benefits, these subscription services actually offer much more value than meets the eye. With millions of members worldwide, platforms have continuously expanded their programs to include a comprehensive suite of benefits that go far beyond delivery advantages.",
-bp1_sub:"The Hidden Benefits of Membership",
-bp1_list:"• Video Content: Thousands of movies, TV shows, and original productions<br>• Music Streaming: Ad-free millions of songs and thousands of playlists<br>• Gaming Benefits: Free games every month and in-game content<br>• Reading Opportunities: Access to thousands of books, magazines, and comics<br>• Fashion Try-On: Try before you buy fashion service<br>• Photo Storage: Unlimited photo backup<br>• Exclusive Discounts: Member-only savings opportunities",
-bp1_footer:"Membership also gives you access to exclusive deals, early access to sales, and special promotions throughout the year. For frequent shoppers, annual membership offers significant savings compared to monthly billing.",
-bp2_title:"Business Solutions: Solutions for Every Size Company",
-bp2_text:"Platforms specifically designed for corporate customers provide tools and features that streamline business purchasing processes. Whether you're a small startup or a large corporation, these platforms offer solutions to make business procurement more efficient and cost-effective.",
-bp2_list:"• Business Pricing: Get access to quantity discounts and business-only pricing<br>• Spend Control: Set purchasing limits and approval workflows for employees<br>• Tax Exemption: Easily upload tax exemption certificates for qualified purchases<br>• Analytics & Reporting: Detailed purchasing reports to track spending patterns<br>• Multi-User Accounts: Share account access while maintaining control",
-bp2_footer:"These services help companies of all sizes optimize their procurement processes and reduce costs. The platforms integrate seamlessly with existing procurement systems and provide the transparency and control that businesses need.",
-bp3_title:"Grocery Shopping: Revolutionary Services",
-bp3_text:"Online shopping is transforming the grocery shopping experience. These services combine the convenience of online shopping with the quality and freshness that customers expect from premium grocery experiences.",
-bp3_sub:"Benefits of Grocery Services",
-bp3_list:"• Same-Day Delivery: Get fresh groceries delivered in hours<br>• Organic & Quality Options: High-quality products with premium standards<br>• Smart Recommendations: Personalized shopping lists based on your habits<br>• Member Discounts: Exclusive savings for members",
-bp3_footer:"Eligible members can enjoy free grocery delivery, combining logistical expertise with quality reputation, creating a shopping experience that saves time while maintaining high standards for freshness and selection.",
-bp4_title:"Unlimited Reading: A World of Books",
-bp4_text:"For book lovers, unlimited reading services represent an exceptional value proposition. For a single monthly fee, subscribers gain unlimited access to over 1 million e-books, thousands of audiobooks, and current magazines. This service is particularly valuable for avid readers who consume multiple books each month.",
-bp4_ideal:"Who is it ideal for?",
-bp4_list:"• Readers who finish 2-3+ books per month<br>• Readers who enjoy exploring different genres<br>• Travelers who want to carry multiple books without the weight<br>• Literature enthusiasts looking to discover new authors<br>• Students and researchers needing access to various texts<br>• Families with multiple readers in the household",
-bp4_footer:"The greatest advantage is that you can read as much as you want without worrying about individual book costs. New titles are added regularly.",
-bp5_title:"Audiobooks: The Modern Way to Experience Books",
-bp5_text:"Audiobook platforms have revolutionized how people consume literature in our busy modern world. As the largest audiobook platforms, they offer professionally narrated books that can be enjoyed during commutes, workouts, or while multitasking. For those with packed schedules, audiobooks provide a practical way to maintain reading habits.",
-bp5_sub:"What Makes Audiobooks Special",
-bp5_list:"• Professional Narration: Books performed by professional actors and narrators<br>• Speed Control: Adjust listening speed to your preference<br>• Offline Listening: Download books for listening without internet<br>• Original Content: Exclusive productions available only on these platforms<br>• Podcast Integration: Thousands of included podcasts",
-bp5_footer:"With membership, you receive credits each month that can be exchanged for any title regardless of price, and these books remain yours even if you cancel your membership.",
-bp6_title:"Main Categories - Your Shopping Headquarters",
-bp6_text:"Main categories represent the core of what makes these platforms such comprehensive shopping destinations. These categories encompass everything from hardware ecosystems to specialized shopping experiences that cater to diverse consumer needs.",
-bp6_sub:"Key Areas in Main Categories",
-bp6_list:"• Devices: Smart speakers, tablets, e-readers, and security systems<br>• Shopping Experiences: Fresh groceries, luxury brands, discounted products<br>• Specialized Shopping: Personalized products, interactive shopping<br>• Content Services: Access to audiobooks, music, and video platforms",
-bp6_footer:"Understanding main categories helps you navigate platforms more efficiently. Basic products offer affordable everyday essentials, while special badges highlight highly-rated, well-priced items ready to ship. The \"Trending Now\" section shows what's currently popular across all categories.",
-bp7_title:"Best Sellers - What Everyone is Buying",
-bp7_text:"Best Sellers lists represent the most purchased items across every category, updated hourly. This real-time ranking provides valuable insights into product popularity, customer preferences, and market trends that can inform your purchasing decisions.",
-bp7_sub:"Why Best Sellers Matter",
-bp7_list:"• Social Proof: Products with high sales volume often indicate customer satisfaction<br>• Trend Identification: Spot emerging product trends before they become mainstream<br>• Quality Indicators: Frequently best-selling items typically represent good value<br>• Seasonal Awareness: Track seasonal trends in various categories",
-bp7_footer:"The Best Sellers page functions as a constantly updated recommendation engine based on actual purchase data. Each product's ranking reflects its sales velocity relative to other items in the same category over a specific time period.",
-bp8_title:"Rising Trends - Spotting What's Hot",
-bp8_text:"The \"Movers & Shakers\" section tracks products with the biggest sales gains over the past 24 hours, providing a real-time view of what's gaining momentum. This section is particularly valuable for identifying emerging trends, viral products, and items experiencing sudden popularity spikes.",
-bp8_sub:"Key Benefits",
-bp8_list:"• Real-Time Insights: See what's trending right now<br>• Early Adoption: Discover products before they hit mainstream awareness<br>• Seasonal Spikes: Track products gaining popularity due to seasonal factors<br>• Influencer Impact: Often reflects products featured in social media content",
-bp8_footer:"Products in this section have typically seen significant sales increases relative to their usual sales volume. This could be due to various factors including media coverage, influencer endorsements, seasonal relevance, or price drops.",
-bp9_title:"New Releases - First Access to Innovation",
-bp9_text:"New Releases sections showcase recently launched products across all categories, providing early access to innovations, updated models, and fresh content. This section is essential for early adopters, tech enthusiasts, and anyone who wants to stay current with the latest products.",
-bp9_sub:"Benefits of Monitoring New Releases",
-bp9_list:"• Early Access: Be among the first to purchase newly available products<br>• Updated Technology: Discover the latest models with improved features<br>• Fresh Content: Access new books, music, movies, and games as they release<br>• Innovation Tracking: Stay informed about product innovations",
-bp9_footer:"The New Releases section is organized by category and update frequency. For physical products, new releases often represent the latest generations with improved specifications. Many products in this section come with launch promotions or introductory pricing.",
-about_svc_title:"About Our Service",
-about_svc_text1:"We created this resource to help shoppers discover valuable campaigns and services that enhance their shopping experience. Our team carefully organizes and presents extensive product catalogs to make it easier for you to find what you're looking for and discover new opportunities.",
-about_svc_text2:"Our focus is on providing useful information to help you make informed shopping decisions. We continuously update our links and descriptions to ensure accuracy and relevance.",
-settings_title:"Settings",language_label:"Language",theme_label:"Theme",theme_dark:"Dark",theme_light:"Light",
-copied_link:"Link copied! You can now share it.",copied_code:"Code copied! ✓",copied_email:"Email copied! ✓",
-no_results:"No results",all_label:"All",expired:"Expired",expires:"Expires",copy_label:"Copy",
-cg_top_title:"Top Lists",cg_top_sub:"Featured best-of collections",cg_best_title:"Best Sellers by Category",cg_best_sub:"Top-selling products",cg_std_title:"Standard Categories",cg_std_sub:"Full product catalog"
-},
-tr:{
-nav_home:"Ana Sayfa",nav_cats:"Kategoriler",nav_promos:"Promosyonlar",nav_settings:"Ayarlar",
-hero_home_title:"İndirim Fırsatı Kampanya Evreni",hero_home_sub:"Akıllı Alışveriş İpuçları ve Özel Kampanyalar",
-hero_cats_title:"Kategoriye Göre Alışveriş",hero_cats_sub:"Tüm ürün kategorilerine göz atın.",
-hero_promos_title:"Promosyon ve İndirim Kodları 🎁",hero_promos_sub:"Geçerli indirim kodlarını kopyalayın.",
-hero_about_title:"Affiliate Product Showcase Hakkında",hero_about_sub:"Bilmeniz gereken her şey.",
-search_home_ph:"Kategorilerde ara...",search_cat_ph:"Kategori ara...",search_promo_ph:"Kod ara...",
-all_categories:"Tüm Kategoriler",
-welcome_title:"🛍️ İndirim Fırsatı Kampanya Evrenine Hoş Geldiniz",
-welcome_text:"Bu kapsamlı alışveriş rehberini, çevrimiçi perakende ve tüketici davranışı analizi konusundaki yılların deneyimiyle oluşturduk. Ekibimiz size en güncel ve değerli alışveriş kaynaklarını sunmak için yorulmadan çalışıyor. Akıllı alışverişin herkes için erişilebilir olması gerektiğine inanıyoruz, bu yüzden binlerce ürün ve hizmeti kolayca gezinebileceğiniz kategorilere ayırdık.",
-chk_title:"Doğrulanmış Linkler",chk_text:"Her linkin resmi ürün ve hizmetlere yönlendirdiğinden emin olmak için doğruluyoruz. Bozuk link yok, yönlendirme yok.",
-dly_title:"Günlük Güncelleme",dly_text:"Ekibimiz fırsatları ve promosyonları her gün güncelliyor. Binlerce ürünü sizin yerinize izliyoruz.",
-exc_title:"Özel Erişim",exc_text:"Satışlara ve üyelere özel indirimlere erken erişim sağlamak için büyük platformlarla iş birliği yaptık.",
-cur_title:"Küratörlü Seçim",cur_text:"Her şeyi listelemiyoruz - sadece gerçek müşteri yorumlarına ve kendi testlerimize dayanarak en iyi ürünleri seçiyoruz.",
-cs_title:"Çok Yakında!",cs_text:"Promosyon ve indirim kodları çok yakında eklenecek. Takipte kalın!",cs_sub:"🔔 Özel fırsatları kaçırmamak için bizi takip edin.",
-rate_title:"Uygulamayı Oyla",rate_text:"Uygulamadan keyif alıyor musunuz? Google Play'de 5 yıldız verin — bize çok yardımcı olur!",rate_hint:"Google Play'de oy vermek için bir yıldıza dokunun",
-contact_title:"İletişim",contact_text:"Soru, öneri veya geri bildiriminiz mi var? Bize ulaşın.",
-imp_title:"Önemli",imp_text:"<strong>Uygulamayı güncel tutun!</strong> En son fırsatlardan, promosyon kodlarından ve özelliklerden yararlanmaya devam etmek için lütfen uygulamanın en son sürümünü kullanın.",
-imp_sub:"Uygulamayı yeni özellikler, hata düzeltmeleri ve güncel içerikle düzenli olarak geliştiriyoruz.",
-legal_title:"Yasal",privacy_title:"Gizlilik Politikası",terms_title:"Şartlar ve Koşullar",
-info_title:"Bilgi",info_about_title:"Bu Site Hakkında",
-info_about_text:"Bu siteyi, alışveriş yapanların çevrimiçi mevcut en iyi ürün ve hizmetleri keşfetmelerine yardımcı olmak için oluşturduk. Ekibimiz, deneyiminizi daha kolay ve keyifli hale getirmek için çeşitli alışveriş platformlarına ait linkleri dikkatlice seçip düzenler.",
-info_mission_title:"Misyonumuz: En İyi Fırsatları Bulmanıza Yardımcı Olmak",
-info_mission_text:"Temel amacımız, çevrimiçi mevcut geniş ürün, hizmet ve özel teklif yelpazesini keşfetmenize yardımcı olmaktır. Alışveriş deneyiminizi daha uygun hale getirmek ve kaçırabileceğiniz ilginç kampanyaları ve promosyonları vurgulamak için bu linkleri seçtik.",
-info_how_title:"Nasıl Tasarruf Etmenize Yardımcı Oluyoruz",
-info_how_text:"• Geniş ürün kataloglarını kolay gezinilebilir kategorilere ayırıyoruz<br>• Özel promosyonları ve sınırlı süreli teklifleri vurguluyoruz<br>• Bilinçli kararlar vermenize yardımcı olacak ayrıntılı açıklamalar sunuyoruz<br>• Yeni çıkanları ve trend ürünleri gösteriyoruz<br>• Bilmediğiniz hizmetleri keşfetmenize yardımcı oluyoruz",
-info_price_title:"Fiyat ve Stok Bilgileri",
-info_price_text:"Ürün fiyatları ve stok durumu sık sık ve gerçek zamanlı olarak değişir. Bu sitede gösterilen fiyatlar ve ürün bilgileri, son güncelleme anındaki verileri yansıtır. En güncel bilgi için satın alma öncesi ilgili platformun resmi web sitesini kontrol etmenizi öneririz.",
-info_acc_title:"İçerik Doğruluğu",info_acc_text:"Bu sitede sağlanan bilgiler genel alışveriş rehberliği amaçlıdır. Ürün özellikleri, fiyatları ve kampanya detayları ilgili platformlar tarafından değiştirilebilir. En güncel bilgi için her zaman resmi web sitesini kontrol etmenizi öneririz.",
-info_disc_title:"Yasal Uyarı",info_disc_text:"Bu sitedeki bilgiler genel alışveriş rehberliği için sağlanmıştır. Herhangi bir ürün veya hizmet için öneri veya garanti vermiyoruz. Satın alma kararları vermeden önce ürün incelemelerini ve özelliklerini dikkatlice incelemenizi öneririz.",
-info_updated:"Son Güncelleme:",
-aff_title:"Satış Ortaklığı Bildirimi",aff_text:"Bu uygulamadaki bazı linkler satış ortaklığı linkleridir. Bunlar üzerinden alışveriş yaparsanız, size ek maliyet olmaksızın küçük bir komisyon kazanabiliriz. Bu, uygulamanın ücretsiz kalmasına yardımcı olur.",
-blog_sec_title:"Akıllı Alışveriş Sırları",
-blog_sec_intro:"Çevrimiçi alışveriş platformları milyonlarca ürün ve hizmet sunar, bu da onları dünyanın en büyük çevrimiçi pazar yerlerinden bazıları yapar. Ancak, en iyi fırsatları bulmak, doğru kampanyalardan haberdar olmak ve paranızın tam karşılığını almak için bu geniş seçimde gezinmek güvenilir bir rehber gerektirir.",
-blog_offer_title:"Bu Rehber Size Neler Sunuyor",
-blog_offer_text:"• Üyelik programlarının tüm avantajlarını öğrenin<br>• En son kampanya ve indirimlere erişin<br>• Kategoriye göre en çok satan ürünleri keşfedin<br>• Özel hizmetlerden yararlanın<br>• Güvenli ve avantajlı alışveriş için ipuçları alın",
-blog_sec_footer:"Aşağıda, kategorilere göre düzenlenmiş resmi linkler, kampanyalar ve özel hizmetler bulacaksınız. Alışveriş deneyiminizi geliştirmek için ilgili tüm linklere ve ayrıntılı açıklamalara erişmek üzere herhangi bir kategoriyi genişletin.",
-blog_all_title:"Alışveriş Hizmetleri Hakkında Bilmeniz Gereken Her Şey",
-bp1_title:"Üyelik: Sadece Hızlı Kargodan Fazlası",bp1_text:"Çoğu kullanıcı üyelik programlarını hızlı ve ücretsiz kargo avantajlarıyla bilir, ancak bu abonelik hizmetleri aslında göründüğünden çok daha fazla değer sunar. Dünya çapında milyonlarca üyeyle platformlar, programlarını teslimat avantajlarının çok ötesine geçen kapsamlı bir avantaj paketi içerecek şekilde sürekli genişletti.",
-bp1_sub:"Üyeliğin Gizli Avantajları",
-bp1_list:"• Video İçerik: Binlerce film, dizi ve özgün yapım<br>• Müzik Yayını: Reklamsız milyonlarca şarkı ve binlerce çalma listesi<br>• Oyun Avantajları: Her ay ücretsiz oyunlar ve oyun içi içerik<br>• Okuma Fırsatları: Binlerce kitap, dergi ve çizgi romana erişim<br>• Moda Deneme: Satın almadan önce deneme hizmeti<br>• Fotoğraf Depolama: Sınırsız fotoğraf yedekleme<br>• Özel İndirimler: Üyelere özel tasarruf fırsatları",
-bp1_footer:"Üyelik ayrıca size yıl boyunca özel fırsatlara, satışlara erken erişime ve özel promosyonlara erişim sağlar. Sık alışveriş yapanlar için yıllık üyelik, aylık faturalandırmaya kıyasla önemli tasarruflar sunar.",
-bp2_title:"İş Çözümleri: Her Boyuttaki Şirket için Çözümler",bp2_text:"Kurumsal müşteriler için özel olarak tasarlanmış platformlar, iş satın alma süreçlerini kolaylaştıran araçlar ve özellikler sunar. Küçük bir girişim veya büyük bir şirket olun, bu platformlar iş tedarikini daha verimli ve uygun maliyetli hale getirecek çözümler sunar.",
-bp2_list:"• İş Fiyatlandırması: Miktar indirimleri ve sadece işletmelere özel fiyatlandırmaya erişin<br>• Harcama Kontrolü: Çalışanlar için satın alma limitleri ve onay iş akışları belirleyin<br>• Vergi Muafiyeti: Uygun satın alımlar için vergi muafiyet sertifikalarını kolayca yükleyin<br>• Analitik & Raporlama: Harcama modellerini izlemek için ayrıntılı satın alma raporları<br>• Çok Kullanıcılı Hesaplar: Kontrolü koruyarak hesap erişimini paylaşın",
-bp2_footer:"Bu hizmetler, her büyüklükteki şirketin satın alma süreçlerini optimize etmesine ve maliyetleri düşürmesine yardımcı olur. Platformlar mevcut satın alma sistemleriyle sorunsuz şekilde entegre olur ve işletmelerin ihtiyaç duyduğu şeffaflığı ve kontrolü sağlar.",
-bp3_title:"Market Alışverişi: Devrim Niteliğinde Hizmetler",bp3_text:"Çevrimiçi alışveriş, market alışverişi deneyimini dönüştürüyor. Bu hizmetler, çevrimiçi alışverişin kolaylığını müşterilerin premium market deneyimlerinden beklediği kalite ve tazelikle birleştirir.",
-bp3_sub:"Market Hizmetlerinin Avantajları",
-bp3_list:"• Aynı Gün Teslimat: Taze market ürünlerini saatler içinde teslim alın<br>• Organik & Kaliteli Seçenekler: Premium standartlara sahip yüksek kaliteli ürünler<br>• Akıllı Öneriler: Alışkanlıklarınıza dayalı kişiselleştirilmiş alışveriş listeleri<br>• Üye İndirimleri: Üyelere özel tasarruflar",
-bp3_footer:"Uygun üyeler, lojistik uzmanlığını kalite itibarıyla birleştiren ücretsiz market teslimatının keyfini çıkarabilir, tazelik ve seçim için yüksek standartları korurken zaman kazandıran bir alışveriş deneyimi yaratabilir.",
-bp4_title:"Sınırsız Okuma: Bir Kitap Dünyası",bp4_text:"Kitap severler için sınırsız okuma hizmetleri olağanüstü bir değer sunar. Tek bir aylık ücretle aboneler 1 milyondan fazla e-kitaba, binlerce sesli kitaba ve güncel dergilere sınırsız erişim elde eder. Bu hizmet özellikle her ay birden fazla kitap tüketen hevesli okuyucular için değerlidir.",
-bp4_ideal:"Kimler için ideal?",
-bp4_list:"• Ayda 2-3+ kitap bitiren okuyucular<br>• Farklı türleri keşfetmeyi seven okuyucular<br>• Ağırlık olmadan birden fazla kitap taşımak isteyen gezginler<br>• Yeni yazarlar keşfetmek isteyen edebiyat meraklıları<br>• Çeşitli metinlere erişmesi gereken öğrenciler ve araştırmacılar<br>• Evde birden fazla okuyucunun olduğu aileler",
-bp4_footer:"En büyük avantaj, bireysel kitap maliyetleri konusunda endişelenmeden istediğiniz kadar okuyabilmenizdir. Yeni başlıklar düzenli olarak eklenir.",
-bp5_title:"Sesli Kitaplar: Kitapları Deneyimlemenin Modern Yolu",bp5_text:"Sesli kitap platformları, yoğun modern dünyamızda insanların edebiyatı tüketme biçimini kökten değiştirdi. En büyük sesli kitap platformları olarak, yolculuklar, egzersizler veya çoklu görevler sırasında keyif alınabilecek profesyonelce seslendirilmiş kitaplar sunarlar. Yoğun programları olanlar için sesli kitaplar, okuma alışkanlıklarını sürdürmenin pratik bir yolunu sağlar.",
-bp5_sub:"Sesli Kitapları Özel Kılan Nedir",
-bp5_list:"• Profesyonel Anlatım: Profesyonel aktörler ve anlatıcılar tarafından seslendirilen kitaplar<br>• Hız Kontrolü: Dinleme hızını tercihinize göre ayarlayın<br>• Çevrimdışı Dinleme: İnternet olmadan dinlemek için kitapları indirin<br>• Özgün İçerik: Sadece bu platformlarda bulunan özel yapımlar<br>• Podcast Entegrasyonu: Binlerce dahil podcast",
-bp5_footer:"Üyelikle, her ay fiyatı ne olursa olsun herhangi bir başlıkla değiştirilebilecek krediler alırsınız ve bu kitaplar üyeliğinizi iptal etseniz bile size ait olmaya devam eder.",
-bp6_title:"Ana Kategoriler - Alışveriş Merkeziniz",bp6_text:"Ana kategoriler, bu platformları bu kadar kapsamlı alışveriş destinasyonları yapan şeyin özünü temsil eder. Bu kategoriler, donanım ekosistemlerinden farklı tüketici ihtiyaçlarına hitap eden özel alışveriş deneyimlerine kadar her şeyi kapsar.",
-bp6_sub:"Ana Kategorilerdeki Kilit Alanlar",
-bp6_list:"• Cihazlar: Akıllı hoparlörler, tabletler, e-okuyucular ve güvenlik sistemleri<br>• Alışveriş Deneyimleri: Taze market, lüks markalar, indirimli ürünler<br>• Özel Alışveriş: Kişiselleştirilmiş ürünler, interaktif alışveriş<br>• İçerik Hizmetleri: Sesli kitap, müzik ve video platformlarına erişim",
-bp6_footer:"Ana kategorileri anlamak, platformlarda daha verimli gezinmenize yardımcı olur. Temel ürünler uygun günlük ihtiyaçlar sunar, özel rozetler ise yüksek puanlı, iyi fiyatlı ürünleri vurgular. \"Trend Olanlar\" bölümü şu anda tüm kategorilerde popüler olanları gösterir.",
-bp7_title:"En Çok Satanlar - Herkesin Aldığı",bp7_text:"En Çok Satanlar listeleri, her kategoride en çok satın alınan ürünleri temsil eder ve saatlik güncellenir. Bu gerçek zamanlı sıralama, satın alma kararlarınızı bilgilendirebilecek ürün popülerliği, müşteri tercihleri ve pazar trendleri hakkında değerli bilgiler sağlar.",
-bp7_sub:"En Çok Satanlar Neden Önemli",
-bp7_list:"• Sosyal Kanıt: Yüksek satış hacmine sahip ürünler genellikle müşteri memnuniyetini gösterir<br>• Trend Tanımlama: Yeni ürün trendlerini ana akıma girmeden önce tespit edin<br>• Kalite Göstergeleri: Sık en çok satan ürünler genellikle iyi değeri temsil eder<br>• Mevsimsel Farkındalık: Çeşitli kategorilerdeki mevsimsel eğilimleri takip edin",
-bp7_footer:"En Çok Satanlar sayfası, gerçek satın alma verilerine dayalı, sürekli güncellenen bir öneri motoru işlevi görür. Her ürünün sıralaması, belirli bir zaman diliminde aynı kategorideki diğer öğelere göre satış hızını yansıtır.",
-bp8_title:"Yükselen Trendler - Neyin Popüler Olduğunu Tespit Etme",bp8_text:"\"Yükselenler\" bölümü, son 24 saat içinde en büyük satış artışlarını yaşayan ürünleri izleyerek ivme kazanan şeylerin gerçek zamanlı bir görünümünü sağlar. Bu bölüm, ortaya çıkan trendleri, viral ürünleri ve ani popülerlik artışları yaşayan öğeleri belirlemek için özellikle değerlidir.",
-bp8_sub:"Kilit Avantajlar",
-bp8_list:"• Gerçek Zamanlı Bilgiler: Şu anda trend olanları görün<br>• Erken Benimseme: Ürünleri ana akım farkındalığa ulaşmadan keşfedin<br>• Mevsimsel Artışlar: Mevsimsel faktörler nedeniyle popülerlik kazanan ürünleri takip edin<br>• Etkileyici Etkisi: Genellikle sosyal medya içeriğinde yer alan ürünleri yansıtır",
-bp8_footer:"Bu bölümdeki ürünler tipik olarak olağan satış hacimlerine göre önemli satış artışları görmüştür. Bu, medya kapsamı, etkileyici destekleri, mevsimsel alaka veya fiyat düşüşleri dahil olmak üzere çeşitli faktörlerden kaynaklanabilir.",
-bp9_title:"Yeni Çıkanlar - İnovasyona İlk Erişim",bp9_text:"Yeni Çıkanlar bölümleri, tüm kategorilerde yeni piyasaya sürülen ürünleri sergileyerek inovasyonlara, güncellenmiş modellere ve taze içeriğe erken erişim sağlar. Bu bölüm, erken benimseyenler, teknoloji meraklıları ve en son ürünlerle güncel kalmak isteyen herkes için gereklidir.",
-bp9_sub:"Yeni Çıkanları İzlemenin Avantajları",
-bp9_list:"• Erken Erişim: Yeni mevcut ürünleri ilk satın alanlardan olun<br>• Güncellenmiş Teknoloji: Gelişmiş özelliklere sahip en son modelleri keşfedin<br>• Taze İçerik: Yeni kitap, müzik, film ve oyunlara yayınlandıkça erişin<br>• İnovasyon Takibi: Ürün inovasyonları hakkında bilgi sahibi olun",
-bp9_footer:"Yeni Çıkanlar bölümü kategori ve güncelleme sıklığına göre düzenlenmiştir. Fiziksel ürünler için yeni çıkanlar genellikle gelişmiş özelliklere sahip en son nesilleri temsil eder. Bu bölümdeki birçok ürün lansman promosyonları veya tanıtım fiyatlandırmasıyla gelir.",
-about_svc_title:"Hizmetimiz Hakkında",
-about_svc_text1:"Bu kaynağı, alışveriş yapanların alışveriş deneyimlerini geliştiren değerli kampanyaları ve hizmetleri keşfetmelerine yardımcı olmak için oluşturduk. Ekibimiz, aradığınızı bulmanızı ve yeni fırsatlar keşfetmenizi kolaylaştırmak için kapsamlı ürün kataloglarını dikkatlice düzenler ve sunar.",
-about_svc_text2:"Odağımız, bilinçli alışveriş kararları vermenize yardımcı olacak faydalı bilgiler sunmaktır. Doğruluk ve alaka düzeyini sağlamak için linklerimizi ve açıklamalarımızı sürekli güncelliyoruz.",
-settings_title:"Ayarlar",language_label:"Dil",theme_label:"Tema",theme_dark:"Koyu",theme_light:"Açık",
-copied_link:"Link kopyalandı, paylaşım yapabilirsiniz.",copied_code:"Kod kopyalandı! ✓",copied_email:"E-posta kopyalandı! ✓",
-no_results:"Sonuç bulunamadı",all_label:"Tümü",expired:"Süresi doldu",expires:"Bitiş",copy_label:"Kopyala",
-cg_top_title:"Öne Çıkan Listeler",cg_top_sub:"Öne çıkan koleksiyonlar",cg_best_title:"Kategoriye Göre En Çok Satanlar",cg_best_sub:"Her kategoride en çok satanlar",cg_std_title:"Standart Kategoriler",cg_std_sub:"Tam ürün kataloğu"
-}
-};
 
 
-// script.js devamı - I18N diğer dilleri orijinal dosyadakiyle aynı (nav_about -> nav_settings değişikliği ile)
-// ... (es, de, fr, ar, ru, pt, it, zh blokları orijinal kodla birebir aynı, sadece nav_about -> nav_settings)
-
-const linksData = {
-cat1Links:[
-{text:"Smart Speaker & Voice Assistant",tid:"L_echo_alexa",link:"https://amzn.to/4xlTjfC",icon:"fas fa-microphone-alt"},
-{text:"Affordable Tablets",tid:"L_fire_tablets",link:"https://amzn.to/4arT099",icon:"fas fa-tablet-alt"},
-{text:"Cloud Gaming",tid:"L_luna",link:"https://amzn.to/4v4Ltpd",icon:"fas fa-cloud"},
-{text:"Fresh Grocery",tid:"L_fresh",link:"https://amzn.to/3Q90VRY",icon:"fas fa-shopping-basket"},
-{text:"Organic Market",tid:"L_wholefoods",link:"https://amzn.to/4g9HXFd",icon:"fas fa-leaf"},
-{text:"Checkout-Free Store",tid:"L_go",link:"https://amzn.to/3QcYPQQ",icon:"fas fa-store"},
-{text:"Budget Finds",tid:"L_haul",link:"https://amzn.to/4ek2aWp",icon:"fas fa-shopping-bag"},
-{text:"Luxury Stores",tid:"L_luxury",link:"https://amzn.to/43sD9TV",icon:"fas fa-gem"},
-{text:"Fashion Store",tid:"L_fashion",link:"https://amzn.to/4ezhUpJ",icon:"fas fa-tshirt"},
-{text:"Gift Shop",tid:"L_gift_shop",link:"https://amzn.to/4vKjbQS",icon:"fas fa-gift"},
-{text:"Shop By Interest",tid:"L_interest",link:"https://amzn.to/3RQ5Ckd",icon:"fas fa-heart"},
-{text:"Custom Products",tid:"L_custom",link:"https://amzn.to/4efPdwP",icon:"fas fa-paint-brush"},
-{text:"Discount Outlet",tid:"L_outlet",link:"https://amzn.to/4v5xmQu",icon:"fas fa-tag"},
-{text:"Handpicked",tid:"L_handpicked",link:"https://amzn.to/49Ruf68",icon:"fas fa-star"},
-{text:"Live Shopping",tid:"L_live",link:"https://amzn.to/4vGM2W1",icon:"fas fa-video"},
-{text:"Organic Market Catering",tid:"L_wf_catering",link:"https://amzn.to/4us9pSe",icon:"fas fa-utensils"},
-{text:"Smart Shopping: Spend less. Smile more.",tid:"L_shopping_main",link:"https://amzn.to/441Q3bG",icon:"fas fa-shopping-cart"},
-{text:"Highly Rated",tid:"L_choice",link:"https://amzn.to/4uy4uiF",icon:"fas fa-award"},
-{text:"Trending Now",tid:"L_trending",link:"https://amzn.to/43o3vXl",icon:"fas fa-fire"},
-{text:"Same-Day Store",tid:"L_sameday",link:"https://amzn.to/4xlyeSu",icon:"fas fa-clock"},
-{text:"Essential Basics",tid:"L_basics",link:"https://amzn.to/4xfDjvv",icon:"fas fa-box"},
-{text:"Gaming Deals",tid:"L_gaming_deals",link:"https://amzn.to/4gdn8st",icon:"fas fa-gamepad"},
-{text:"Gift Cards",tid:"L_gift_cards",link:"https://amzn.to/4edCL0n",icon:"fas fa-gift"},
-{text:"Audiobook Deals",tid:"L_audible_deals",link:"https://amzn.to/43sEjyL",icon:"fas fa-headphones"},
-{text:"Clothing & Fashion",tid:"L_clothing_main",link:"https://amzn.to/4v9N5hy",icon:"fas fa-tshirt"}
-],
-cat2Links:[
-{text:"Membership Free Trial",tid:"L_prime_trial",link:"https://amzn.to/4vxJxp0",icon:"fas fa-crown"},
-{text:"Student Membership Trial",tid:"L_prime_young_trial",link:"https://amzn.to/3S3t7Go",icon:"fas fa-user-graduate"},
-{text:"Paid Membership",tid:"L_prime_paid",link:"https://amzn.to/4edHj7f",icon:"fas fa-crown"},
-{text:"Student Paid Membership",tid:"L_prime_young_paid",link:"https://amzn.to/4xbl5eC",icon:"fas fa-user-graduate"},
-{text:"Access Membership - Free Trial or Paid",tid:"L_prime_access_trial",link:"https://amzn.to/49NFeNV",icon:"fas fa-universal-access"},
-{text:"Video Streaming Add-ons - Free Trial",tid:"L_prime_video_trial",link:"https://amzn.to/4oiaACp",icon:"fas fa-video"},
-{text:"Video Streaming Add-ons - Paid",tid:"L_prime_video_paid",link:"https://amzn.to/4akhh0Q",icon:"fas fa-video"},
-{text:"Audiobooks Plus Free Trial",tid:"L_audible_plus_trial",link:"https://amzn.to/4gbmBar",icon:"fas fa-headphones"},
-{text:"Audiobooks Premium Free Trial",tid:"L_audible_prem_trial",link:"https://amzn.to/4ekHLRf",icon:"fas fa-headphones"},
-{text:"Audiobooks Plus Membership",tid:"L_audible_plus",link:"https://amzn.to/4w0wooP",icon:"fas fa-headphones"},
-{text:"Audiobooks Premium Annual",tid:"L_audible_prem_annual",link:"https://amzn.to/3SwdYNU",icon:"fas fa-headphones"},
-{text:"Audiobooks Premium Monthly",tid:"L_audible_prem_monthly",link:"https://amzn.to/4gbmSdt",icon:"fas fa-headphones"},
-{text:"Audiobooks Gift Membership: 1-3-6-12 months",tid:"L_audible_gift",link:"https://amzn.to/4dZwWoF",icon:"fas fa-gift"},
-{text:"E-Books Unlimited Free Trial",tid:"L_kindle_trial",link:"https://amzn.to/4v7JCQo",icon:"fas fa-book"},
-{text:"E-Books Unlimited Special Promos",tid:"L_kindle_promos",link:"https://amzn.to/4xmxqN5",icon:"fas fa-book"},
-{text:"E-Books Unlimited Membership: 6-12-24 months",tid:"L_kindle_membership",link:"https://amzn.to/4aI7kKL",icon:"fas fa-book"},
-{text:"Music Streaming Free Trial",tid:"L_music_trial",link:"https://amzn.to/4ghW37s",icon:"fas fa-music"},
-{text:"Music Streaming Paid Subscription",tid:"L_music_paid",link:"https://amzn.to/4fCW4CW",icon:"fas fa-music"},
-{text:"Music Streaming Special Promotions",tid:"L_music_promos",link:"https://amzn.to/4endJMK",icon:"fas fa-music"},
-{text:"Music Streaming Free Trial",tid:"L_prime_music_trial",link:"https://amzn.to/4gcNsmB",icon:"fas fa-music"},
-{text:"Baby Registry Create",tid:"L_baby_reg",link:"https://amzn.to/43XPiQX",icon:"fas fa-baby-carriage"},
-{text:"Wedding Registry Create",tid:"L_wedding_reg",link:"https://amzn.to/4uvaxEO",icon:"fas fa-ring"},
-{text:"EBT Card Registration",tid:"L_ebt",link:"https://amzn.to/4vFKHim",icon:"fas fa-credit-card"},
-{text:"Business Solutions",tid:"L_business",link:"https://amzn.to/4edP9xr",icon:"fas fa-briefcase"},
-{text:"Kids Content Free Trial",tid:"L_kids_trial",link:"https://amzn.to/4usbZaS",icon:"fas fa-child"},
-{text:"Kids Content Special Promotions 3 Month",tid:"L_kids_3m",link:"https://amzn.to/3Sympbu",icon:"fas fa-child"},
-{text:"Kids Content Special Promotions 1 Year",tid:"L_kids_1y",link:"https://amzn.to/43Wcn6C",icon:"fas fa-child"},
-{text:"Member Exclusives",tid:"L_prime_excl",link:"https://amzn.to/43ZhR0l",icon:"fas fa-percent"},
-{text:"Gaming Benefits",tid:"L_prime_gaming",link:"https://amzn.to/4ekJkP7",icon:"fas fa-gamepad"},
-{text:"Pet Food & Supplies",tid:"L_pet_food",link:"https://amzn.to/4vl2tYx",icon:"fas fa-paw"},
-{text:"Book Subscription Box",tid:"L_prime_book_box",link:"https://amzn.to/4edJGHb",icon:"fas fa-box-open"},
-{text:"Fashion Alerts",tid:"L_drop",link:"https://amzn.to/4xjlH1R",icon:"fas fa-sms"},
-{text:"Access Membership Free Trial",tid:"L_prime_access_trial2",link:"https://amzn.to/43skpE4",icon:"fas fa-universal-access"},
-{text:"Home Services",tid:"L_home_services",link:"https://amzn.to/4v5ACeG",icon:"fas fa-home"}
-],
-cat3Links:[
-{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/4eli82J",icon:"fas fa-th-large"},
-{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/3QABVDc",icon:"fas fa-laptop"},
-{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4uxv8s3",icon:"fas fa-recycle"},
-{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/3QuKPSK",icon:"fas fa-blender"},
-{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4aICZvB",icon:"fas fa-mobile-alt"},
-{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4vGK8Vq",icon:"fas fa-paint-brush"},
-{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4v5e5yA",icon:"fas fa-headphones"},
-{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/4olEqWn",icon:"fas fa-car"},
-{text:"Baby",tid:"L_baby",link:"https://amzn.to/3RWjJV6",icon:"fas fa-baby"},
-{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/4oielYm",icon:"fas fa-spa"},
-{text:"Books",tid:"L_books",link:"https://amzn.to/4old7vy",icon:"fas fa-book"},
-{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4onkySP",icon:"fas fa-camera"},
-{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4onkCSz",icon:"fas fa-compact-disc"},
-{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4fyJMeI",icon:"fas fa-mobile-alt"},
-{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/3SwXhC0",icon:"fas fa-tshirt"},
-{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/441bg5C",icon:"fas fa-coins"},
-{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/4uyD6B7",icon:"fas fa-desktop"},
-{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4v8Uei6",icon:"fas fa-graduation-cap"},
-{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/43WHE9w",icon:"fas fa-music"},
-{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/3Q6gjhX",icon:"fas fa-plug"},
-{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4vakgl6",icon:"fas fa-film"},
-{text:"Gift Cards",tid:"L_gift_cards_cat",link:"https://amzn.to/4vygpxU",icon:"fas fa-gift"},
-{text:"Grocery & Gourmet Food",tid:"L_grocery",link:"https://amzn.to/4v1hpul",icon:"fas fa-utensils"},
-{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/4onkFxJ",icon:"fas fa-hands"},
-{text:"Health & Household",tid:"L_health",link:"https://amzn.to/3RXN8OF",icon:"fas fa-heartbeat"},
-{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4anjDMq",icon:"fas fa-home"},
-{text:"Industrial & Scientific",tid:"L_industrial",link:"https://amzn.to/3S3Zq88",icon:"fas fa-industry"},
-{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/4dZICrw",icon:"fas fa-book-reader"},
-{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4omZVWY",icon:"fas fa-utensils"},
-{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/4ed2feu",icon:"fas fa-film"},
-{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/4easHH3",icon:"fas fa-guitar"},
-{text:"Office Products",tid:"L_office",link:"https://amzn.to/4xmTMOs",icon:"fas fa-briefcase"},
-{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/3QdvTrW",icon:"fas fa-tree"},
-{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4eavHli",icon:"fas fa-paw"},
-{text:"Software",tid:"L_software",link:"https://amzn.to/4el8Rrl",icon:"fas fa-download"},
-{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4oqnaQ8",icon:"fas fa-futbol"},
-{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/4uqofbO",icon:"fas fa-trophy"},
-{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SxZ1ed",icon:"fas fa-tools"},
-{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/3PQOXMM",icon:"fas fa-puzzle-piece"},
-{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/43sgs2k",icon:"fas fa-gem"},
-{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4eeJ9EC",icon:"fas fa-gamepad"}
-],
-cat4Links:[
-{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/3PSNZQ7",icon:"fas fa-th-large"},
-{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/4easDWo",icon:"fas fa-laptop"},
-{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4eDVGSD",icon:"fas fa-recycle"},
-{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/43uuPmJ",icon:"fas fa-blender"},
-{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4eleeqv",icon:"fas fa-mobile-alt"},
-{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4426TqW",icon:"fas fa-paint-brush"},
-{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4uqpBTW",icon:"fas fa-headphones"},
-{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/43wpong",icon:"fas fa-car"},
-{text:"Baby",tid:"L_baby",link:"https://amzn.to/3QyZ9tt",icon:"fas fa-baby"},
-{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/3S3zn0O",icon:"fas fa-spa"},
-{text:"Books",tid:"L_books",link:"https://amzn.to/4e3j64A",icon:"fas fa-book"},
-{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4galo3d",icon:"fas fa-camera"},
-{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4ojRTyb",icon:"fas fa-compact-disc"},
-{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4e0PXqL",icon:"fas fa-mobile-alt"},
-{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/4e0b38J",icon:"fas fa-tshirt"},
-{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/4eeiwzX",icon:"fas fa-coins"},
-{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/3PQUnaA",icon:"fas fa-desktop"},
-{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4og9wPa",icon:"fas fa-graduation-cap"},
-{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/4fxT8r7",icon:"fas fa-music"},
-{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/4unNlrP",icon:"fas fa-plug"},
-{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4uqAzJe",icon:"fas fa-film"},
-{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/3SwQDvw",icon:"fas fa-hands"},
-{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4w18fOX",icon:"fas fa-home"},
-{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/3QyZqN1",icon:"fas fa-book-reader"},
-{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4vB6eZm",icon:"fas fa-utensils"},
-{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/442tOSY",icon:"fas fa-film"},
-{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/49UWLnj",icon:"fas fa-guitar"},
-{text:"Office Products",tid:"L_office",link:"https://amzn.to/4vGccbh",icon:"fas fa-briefcase"},
-{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/4oiMmbb",icon:"fas fa-tree"},
-{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4uqqSu4",icon:"fas fa-paw"},
-{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4vGmtEG",icon:"fas fa-futbol"},
-{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/3S2aD9h",icon:"fas fa-trophy"},
-{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SiTUi1",icon:"fas fa-tools"},
-{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/4xncllL",icon:"fas fa-puzzle-piece"},
-{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/49S7rTO",icon:"fas fa-gem"},
-{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4v6aksK",icon:"fas fa-gamepad"}
-],
-cat5Links:[
-{text:"Any Department",tid:"L_any_dept",link:"https://amzn.to/3PSNZQ7",icon:"fas fa-th-large"},
-{text:"Tech Devices & Accessories",tid:"L_devices",link:"https://amzn.to/4easDWo",icon:"fas fa-laptop"},
-{text:"Renewed Products",tid:"L_renewed",link:"https://amzn.to/4eDVGSD",icon:"fas fa-recycle"},
-{text:"Appliances",tid:"L_appliances",link:"https://amzn.to/43uuPmJ",icon:"fas fa-blender"},
-{text:"Apps & Games",tid:"L_apps_games",link:"https://amzn.to/4eleeqv",icon:"fas fa-mobile-alt"},
-{text:"Arts, Crafts & Sewing",tid:"L_arts",link:"https://amzn.to/4426TqW",icon:"fas fa-paint-brush"},
-{text:"Audiobooks & Originals",tid:"L_audible_books",link:"https://amzn.to/4uqpBTW",icon:"fas fa-headphones"},
-{text:"Automotive",tid:"L_automotive",link:"https://amzn.to/43wpong",icon:"fas fa-car"},
-{text:"Baby",tid:"L_baby",link:"https://amzn.to/3QyZ9tt",icon:"fas fa-baby"},
-{text:"Beauty & Personal Care",tid:"L_beauty",link:"https://amzn.to/3S3zn0O",icon:"fas fa-spa"},
-{text:"Books",tid:"L_books",link:"https://amzn.to/4e3j64A",icon:"fas fa-book"},
-{text:"Camera & Photo Products",tid:"L_camera",link:"https://amzn.to/4galo3d",icon:"fas fa-camera"},
-{text:"CDs & Vinyl",tid:"L_cds",link:"https://amzn.to/4ojRTyb",icon:"fas fa-compact-disc"},
-{text:"Cell Phones & Accessories",tid:"L_cell_phones",link:"https://amzn.to/4e0PXqL",icon:"fas fa-mobile-alt"},
-{text:"Clothing, Shoes & Jewelry",tid:"L_clothing",link:"https://amzn.to/4e0b38J",icon:"fas fa-tshirt"},
-{text:"Collectible Coins",tid:"L_coins",link:"https://amzn.to/4eeiwzX",icon:"fas fa-coins"},
-{text:"Computers & Accessories",tid:"L_computers",link:"https://amzn.to/3PQUnaA",icon:"fas fa-desktop"},
-{text:"Digital Educational Resources",tid:"L_digital_edu",link:"https://amzn.to/4og9wPa",icon:"fas fa-graduation-cap"},
-{text:"Digital Music",tid:"L_digital_music",link:"https://amzn.to/4fxT8r7",icon:"fas fa-music"},
-{text:"Electronics",tid:"L_electronics",link:"https://amzn.to/4unNlrP",icon:"fas fa-plug"},
-{text:"Entertainment Collectibles",tid:"L_ent_collectibles",link:"https://amzn.to/4uqAzJe",icon:"fas fa-film"},
-{text:"Handmade Products",tid:"L_handmade",link:"https://amzn.to/3SwQDvw",icon:"fas fa-hands"},
-{text:"Home & Kitchen",tid:"L_home_kitchen",link:"https://amzn.to/4w18fOX",icon:"fas fa-home"},
-{text:"E-Book Store",tid:"L_kindle_store",link:"https://amzn.to/3QyZqN1",icon:"fas fa-book-reader"},
-{text:"Kitchen & Dining",tid:"L_kitchen_dining",link:"https://amzn.to/4vB6eZm",icon:"fas fa-utensils"},
-{text:"Movies & TV",tid:"L_movies_tv",link:"https://amzn.to/442tOSY",icon:"fas fa-film"},
-{text:"Musical Instruments",tid:"L_musical",link:"https://amzn.to/49UWLnj",icon:"fas fa-guitar"},
-{text:"Office Products",tid:"L_office",link:"https://amzn.to/4vGccbh",icon:"fas fa-briefcase"},
-{text:"Patio, Lawn & Garden",tid:"L_patio",link:"https://amzn.to/4oiMmbb",icon:"fas fa-tree"},
-{text:"Pet Supplies",tid:"L_pet",link:"https://amzn.to/4uqqSu4",icon:"fas fa-paw"},
-{text:"Sports & Outdoors",tid:"L_sports",link:"https://amzn.to/4vGmtEG",icon:"fas fa-futbol"},
-{text:"Sports Collectibles",tid:"L_sports_collect",link:"https://amzn.to/3S2aD9h",icon:"fas fa-trophy"},
-{text:"Tools & Home Improvement",tid:"L_tools",link:"https://amzn.to/3SiTUi1",icon:"fas fa-tools"},
-{text:"Toys & Games",tid:"L_toys",link:"https://amzn.to/4xncllL",icon:"fas fa-puzzle-piece"},
-{text:"Unique Finds",tid:"L_unique",link:"https://amzn.to/49S7rTO",icon:"fas fa-gem"},
-{text:"Video Games",tid:"L_video_games",link:"https://amzn.to/4v6aksK",icon:"fas fa-gamepad"}
-],
-cat6Links:[
-{text:"Baby Registry Create",tid:"L_baby_reg",link:"https://amzn.to/43XPiQX",icon:"fas fa-baby-carriage"},
-{text:"Wedding Registry Create",tid:"L_wedding_reg",link:"https://amzn.to/4uvaxEO",icon:"fas fa-ring"},
-{text:"EBT Card Registration",tid:"L_ebt",link:"https://amzn.to/4vFKHim",icon:"fas fa-credit-card"},
-{text:"Business Solutions",tid:"L_business",link:"https://amzn.to/4edP9xr",icon:"fas fa-briefcase"},
-{text:"Kids Content Free Trial",tid:"L_kids_trial",link:"https://amzn.to/4usbZaS",icon:"fas fa-child"},
-{text:"Kids Content Special Promotions 3 Month",tid:"L_kids_3m",link:"https://amzn.to/3Sympbu",icon:"fas fa-child"},
-{text:"Kids Content Special Promotions 1 Year",tid:"L_kids_1y",link:"https://amzn.to/43Wcn6C",icon:"fas fa-child"},
-{text:"Member Exclusives",tid:"L_prime_excl",link:"https://amzn.to/43ZhR0l",icon:"fas fa-percent"},
-{text:"Gaming Benefits",tid:"L_prime_gaming",link:"https://amzn.to/4ekJkP7",icon:"fas fa-gamepad"},
-{text:"Pet Food & Supplies",tid:"L_pet_food",link:"https://amzn.to/4vl2tYx",icon:"fas fa-paw"}
-]
-};
-const categoriesMeta = [
-{key:"cat1Links",icon:"fas fa-home",titleKey:"cat_main_title",subKey:"cat_main_sub",descKey:"cat_main_desc"},
-{key:"cat2Links",icon:"fas fa-crown",titleKey:"cat_mem_title",subKey:"cat_mem_sub",descKey:"cat_mem_desc"},
-{key:"cat3Links",icon:"fas fa-trophy",titleKey:"cat_best_title",subKey:"cat_best_sub",descKey:"cat_best_desc"},
-{key:"cat4Links",icon:"fas fa-chart-line",titleKey:"cat_trend_title",subKey:"cat_trend_sub",descKey:"cat_trend_desc"},
-{key:"cat5Links",icon:"fas fa-bell",titleKey:"cat_new_title",subKey:"cat_new_sub",descKey:"cat_new_desc"},
-{key:"cat6Links",icon:"fas fa-cogs",titleKey:"cat_svc_title",subKey:"cat_svc_sub",descKey:"cat_svc_desc"}
-];
-const topListsData = [
-{key:"top_best_sellers",icon:"fas fa-trophy",link:"https://link.amazon/B03CPy5N4"},
-{key:"top_new_releases",icon:"fas fa-bell",link:"https://link.amazon/A00BTRIv5"},
-{key:"top_movers_shakers",icon:"fas fa-chart-line",link:"https://link.amazon/A03E6T1o7"},
-{key:"top_most_wished",icon:"fas fa-heart",link:"https://link.amazon/A02snpCo8"},
-{key:"top_amazon_haul",icon:"fas fa-shopping-bag",link:"https://link.amazon/B07UKdx3J"},
-{key:"top_amazon_renewed",icon:"fas fa-recycle",link:"https://link.amazon/B0agIpZkD"}
-];
-const bestSellersData = [
-{key:"cat_electronics",icon:"fas fa-plug",link:"https://link.amazon/B0evpcbbU"},
-{key:"cat_computers",icon:"fas fa-desktop",link:"https://link.amazon/B03jOgzXV"},
-{key:"cat_clothing",icon:"fas fa-tshirt",link:"https://link.amazon/B07SkFN0x"},
-{key:"cat_home_kitchen",icon:"fas fa-home",link:"https://link.amazon/B0cAjEbdY"},
-{key:"cat_beauty",icon:"fas fa-spa",link:"https://link.amazon/B0arBRRQo"},
-{key:"cat_books",icon:"fas fa-book",link:"https://link.amazon/B0fguHDcw"},
-{key:"cat_toys",icon:"fas fa-puzzle-piece",link:"https://link.amazon/B0d7blDxB"},
-{key:"cat_sports",icon:"fas fa-futbol",link:"https://link.amazon/B0fuiw9ua"},
-{key:"cat_automotive",icon:"fas fa-car",link:"https://link.amazon/B0djVpNm8"},
-{key:"cat_industrial",icon:"fas fa-industry",link:"https://link.amazon/B0a6BDGN4"},
-{key:"cat_grocery",icon:"fas fa-utensils",link:"https://link.amazon/B07gc0LT3"},
-{key:"cat_tools",icon:"fas fa-tools",link:"https://link.amazon/B07Xu8Zaq"},
-{key:"cat_patio",icon:"fas fa-tree",link:"https://link.amazon/B0darJWtv"},
-{key:"cat_pet",icon:"fas fa-paw",link:"https://link.amazon/B00jHjDEE"},
-{key:"cat_apps",icon:"fas fa-mobile-alt",link:"https://link.amazon/B0cZbx52W"},
-{key:"cat_audible",icon:"fas fa-headphones",link:"https://link.amazon/B00MJJnks"},
-{key:"cat_devices",icon:"fas fa-laptop",link:"https://link.amazon/B0cnkBVHk"}
-];
-const standardData = [
-{key:"cat_electronics",icon:"fas fa-plug",link:"https://link.amazon/B0jl8iKIg"},
-{key:"cat_computers",icon:"fas fa-desktop",link:"https://link.amazon/B0huXieu0"},
-{key:"cat_clothing",icon:"fas fa-tshirt",link:"https://link.amazon/B010yIEX3"},
-{key:"cat_home_kitchen",icon:"fas fa-home",link:"https://link.amazon/B08CoDvsu"},
-{key:"cat_beauty",icon:"fas fa-spa",link:"https://link.amazon/B0a0T24lb"},
-{key:"cat_books",icon:"fas fa-book",link:"https://link.amazon/A0hfii24M"},
-{key:"cat_toys",icon:"fas fa-puzzle-piece",link:"https://link.amazon/B0hiuNmsN"},
-{key:"cat_sports",icon:"fas fa-futbol",link:"https://link.amazon/B0bvYtpry"},
-{key:"cat_automotive",icon:"fas fa-car",link:"https://link.amazon/B0iHWK7tt"},
-{key:"cat_industrial",icon:"fas fa-industry",link:"https://link.amazon/B0gE0DCFw"},
-{key:"cat_grocery",icon:"fas fa-utensils",link:"https://link.amazon/B00s9ip8l"},
-{key:"cat_tools",icon:"fas fa-tools",link:"https://link.amazon/B00i14FE6"},
-{key:"cat_patio",icon:"fas fa-tree",link:"https://link.amazon/B0dTKDIh4"},
-{key:"cat_pet",icon:"fas fa-paw",link:"https://link.amazon/B06T8a0tI"},
-{key:"cat_apps",icon:"fas fa-mobile-alt",link:"https://link.amazon/B0buhpPha"},
-{key:"cat_audible",icon:"fas fa-headphones",link:"https://link.amazon/B06KwEOye"},
-{key:"cat_devices",icon:"fas fa-laptop",link:"https://link.amazon/B01Ta5LO9"}
-];
-const promoData = [];
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
 let currentLang = 'en', currentTheme = 'dark';
@@ -669,7 +242,7 @@ if(homeCatFilter!=='all'&&meta.key!==homeCatFilter)return;
 renderCategoryCard(meta,wrap,homeCatFilter!=='all',null);cnt++;
 });
 }
-$('#homeCount').textContent=cnt;
+const hc=$('#homeCount');if(hc)hc.textContent=cnt;
 if(cnt===0)wrap.innerHTML=`<div class="empty"><i class="fas fa-search"></i><p>${t('no_results')}</p></div>`;
 }
 function renderHomeChips(){
@@ -737,7 +310,7 @@ f.forEach(p=>list.appendChild(renderPromoCard(p)));
 }
 function switchView(name){
 $$('.view').forEach(v=>v.classList.remove('active'));
-$$('.nav-item').forEach(n=>n.classList.remove('active'));
+$$('.nav-item[data-view]').forEach(n=>n.classList.remove('active'));
 const tgt=$('#view-'+name);if(tgt)tgt.classList.add('active');
 const nav=document.querySelector(`.nav-item[data-view="${name}"]`);if(nav)nav.classList.add('active');
 window.scrollTo({top:0,behavior:'smooth'});
@@ -745,7 +318,6 @@ window.scrollTo({top:0,behavior:'smooth'});
 function openModal(id){const m=document.getElementById(id);if(m){m.classList.add('active');document.body.style.overflow='hidden'}}
 function closeModal(id){const m=document.getElementById(id);if(m){m.classList.remove('active');document.body.style.overflow=''}}
 
-// Sayfa yüklendiğinde
 document.addEventListener('DOMContentLoaded',()=>{
 let st='dark';try{st=localStorage.getItem('aps_theme')||'dark'}catch(_){}setTheme(st);
 try{currentLang=localStorage.getItem('aps_lang')||'en'}catch(_){}
@@ -757,10 +329,14 @@ if($('#homeCategories')){renderHomeChips();renderHomeCategories();}
 if($('#catGroups')){renderCatGroups();}
 if($('#promoList')||$('#promoEmpty')){renderPromoChips();renderPromos();}
 
-// Nav item tıklamaları (index.html için)
-$$('.nav-item[data-view]').forEach(n=>n.addEventListener('click',()=>{
+// Bottom nav tıklamaları
+$$('.nav-item[data-view]').forEach(n=>n.addEventListener('click',e=>{
+e.preventDefault();
 const view=n.dataset.view;
-if(view==='settings'){window.location.href='info.html';return;}
+if(view==='settings'){
+openModal('settingsModal');
+return;
+}
 switchView(view);
 }));
 
@@ -779,10 +355,6 @@ g.style.display=(q===''||v>0)?'block':'none';
 });
 });
 
-// Header buttons
-const sb=$('#settingsBtn');if(sb)sb.addEventListener('click',()=>openModal('settingsModal'));
-const bb=$('#backBtn');if(bb)bb.addEventListener('click',()=>{window.location.href='index.html';});
-
 // Modal kapatma
 $$('.modal-close').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));
 $$('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)closeModal(o.id)}));
@@ -790,7 +362,7 @@ $$('.modal-overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)c
 // Theme buttons
 $$('.opt-btn[data-theme]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme)));
 
-// Stars
+// Stars (info.html)
 const sr=$('#starsRow');if(sr)sr.addEventListener('click',e=>{
 const btn=e.target.closest('.star-btn');if(!btn)return;
 const n=+btn.dataset.star;
@@ -798,14 +370,14 @@ $$('.star-btn').forEach(s=>s.classList.toggle('active',+s.dataset.star<=n));
 setTimeout(()=>window.open(CONFIG.playStoreUrl,'_blank'),300);
 });
 
-// Copy mail
+// Copy mail (info.html)
 const cm=$('#copyMailBtn');if(cm)cm.addEventListener('click',e=>{
 copyText(CONFIG.contactEmail,t('copied_email'));
 e.currentTarget.classList.add('copied');
 setTimeout(()=>e.currentTarget.classList.remove('copied'),1500);
 });
 
-// Legal buttons
+// Legal buttons (info.html)
 const op=$('#openPrivacyBtn');if(op)op.addEventListener('click',()=>openModal('privacyModal'));
 const ot=$('#openTermsBtn');if(ot)ot.addEventListener('click',()=>openModal('termsModal'));
 
