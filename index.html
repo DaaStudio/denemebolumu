@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115" id="themeColorMeta">
+<title>Affiliate Product Showcase</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-anim"><div class="bg-blob b1"></div><div class="bg-blob b2"></div><div class="bg-blob b3"></div><div class="bg-blob b4"></div></div>
+<header class="app-header">
+<button class="header-btn" id="settingsBtn" aria-label="Settings"><i class="fas fa-cog"></i></button>
+</header>
+<main class="app-main">
+<section class="view active" id="view-home">
+<div class="hero"><h1 data-i18n="hero_home_title"></h1><p data-i18n="hero_home_sub"></p></div>
+<div class="search-wrap"><input type="text" class="search-box" id="searchHome" data-i18n-ph="search_home_ph"><i class="fas fa-search search-ico"></i></div>
+<div class="section-title"><i class="fas fa-th-large"></i> <span data-i18n="all_categories"></span> <span class="count" id="homeCount">0</span></div>
+<div class="chip-row" id="homeChips"></div>
+<div id="homeCategories"></div>
+<div class="content-card">
+<h2 data-i18n="welcome_title"></h2>
+<p data-i18n="welcome_text"></p>
+<div class="company-highlights">
+<div class="company-highlight-item"><i class="fas fa-check-circle"></i><h3 data-i18n="chk_title"></h3><p data-i18n="chk_text"></p></div>
+<div class="company-highlight-item"><i class="fas fa-clock"></i><h3 data-i18n="dly_title"></h3><p data-i18n="dly_text"></p></div>
+<div class="company-highlight-item"><i class="fas fa-tag"></i><h3 data-i18n="exc_title"></h3><p data-i18n="exc_text"></p></div>
+<div class="company-highlight-item"><i class="fas fa-star"></i><h3 data-i18n="cur_title"></h3><p data-i18n="cur_text"></p></div>
+</div>
+</div>
+</section>
+<section class="view" id="view-cats">
+<div class="hero"><h1 data-i18n="hero_cats_title"></h1><p data-i18n="hero_cats_sub"></p></div>
+<div class="search-wrap"><input type="text" class="search-box" id="searchCat" data-i18n-ph="search_cat_ph"><i class="fas fa-search search-ico"></i></div>
+<div id="catGroups"></div>
+</section>
+<section class="view" id="view-promos">
+<div class="hero"><h1 data-i18n="hero_promos_title"></h1><p data-i18n="hero_promos_sub"></p></div>
+<div class="search-wrap" id="promoSearchWrap" style="display:none"><input type="text" class="search-box" id="searchPromo" data-i18n-ph="search_promo_ph"><i class="fas fa-search search-ico"></i></div>
+<div class="chip-row" id="promoChips" style="display:none"></div>
+<div id="promoEmpty"><div class="coming-soon"><div class="cs-icon"><i class="fas fa-gift"></i></div><h2 data-i18n="cs_title"></h2><p data-i18n="cs_text"></p><p class="cs-sub" data-i18n="cs_sub"></p></div></div>
+<div id="promoList" style="display:none"></div>
+</section>
+</main>
+<nav class="bottom-nav">
+<a class="nav-item active" data-view="home"><i class="fas fa-home"></i><span data-i18n="nav_home"></span></a>
+<a class="nav-item" data-view="cats"><i class="fas fa-th-large"></i><span data-i18n="nav_cats"></span></a>
+<a class="nav-item" data-view="promos"><i class="fas fa-tags"></i><span data-i18n="nav_promos"></span></a>
+<a class="nav-item" data-view="settings"><i class="fas fa-cog"></i><span data-i18n="nav_settings"></span></a>
+</nav>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg"></span></div>
+<div class="modal-overlay" id="settingsModal">
+<div class="modal-box">
+<div class="modal-head"><h2><i class="fas fa-cog"></i> <span data-i18n="settings_title"></span></h2><button class="modal-close" data-close="settingsModal"><i class="fas fa-times"></i></button></div>
+<div class="modal-body">
+<div class="settings-group"><label data-i18n="language_label"></label><div class="lang-grid" id="langGrid"></div></div>
+<div class="settings-group"><label data-i18n="theme_label"></label><div class="option-row"><button class="opt-btn" data-theme="dark"><i class="fas fa-moon"></i> <span data-i18n="theme_dark"></span></button><button class="opt-btn" data-theme="light"><i class="fas fa-sun"></i> <span data-i18n="theme_light"></span></button></div></div>
+</div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

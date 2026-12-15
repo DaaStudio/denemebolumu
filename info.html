@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115" id="themeColorMeta">
+<title>About - Affiliate Product Showcase</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="info-page">
+<div class="bg-anim"><div class="bg-blob b1"></div><div class="bg-blob b2"></div><div class="bg-blob b3"></div><div class="bg-blob b4"></div></div>
+<header class="app-header">
+<button class="header-btn back-btn" id="backBtn" aria-label="Back"><i class="fas fa-arrow-left"></i></button>
+<button class="header-btn" id="settingsBtn" aria-label="Settings"><i class="fas fa-cog"></i></button>
+</header>
+<main class="app-main">
+<div class="hero"><h1 data-i18n="hero_about_title"></h1><p data-i18n="hero_about_sub"></p></div>
+<div class="action-card">
+<h3><i class="fas fa-star"></i> <span data-i18n="rate_title"></span></h3>
+<p data-i18n="rate_text"></p>
+<div class="stars-row" id="starsRow"><button class="star-btn" data-star="1">★</button><button class="star-btn" data-star="2">★</button><button class="star-btn" data-star="3">★</button><button class="star-btn" data-star="4">★</button><button class="star-btn" data-star="5">★</button></div>
+<p class="rate-hint" data-i18n="rate_hint"></p>
+</div>
+<div class="action-card">
+<h3><i class="fas fa-envelope"></i> <span data-i18n="contact_title"></span></h3>
+<p data-i18n="contact_text"></p>
+<div class="contact-row"><a href="mailto:daastudio42@gmail.com">daastudio42@gmail.com</a><button class="copy-mail-btn" id="copyMailBtn"><i class="fas fa-copy"></i></button></div>
+</div>
+<div class="action-card important-card">
+<h3><i class="fas fa-exclamation-triangle"></i> <span data-i18n="imp_title"></span></h3>
+<p data-i18n="imp_text"></p>
+<div class="disclosure" data-i18n="imp_sub"></div>
+</div>
+<div class="action-card">
+<h3><i class="fas fa-file-alt"></i> <span data-i18n="legal_title"></span></h3>
+<div class="link-btn-row">
+<button class="link-btn" id="openPrivacyBtn"><span><i class="fas fa-shield-alt" style="margin-right:8px"></i><span data-i18n="privacy_title"></span></span><i class="fas fa-chevron-right"></i></button>
+<button class="link-btn" id="openTermsBtn"><span><i class="fas fa-gavel" style="margin-right:8px"></i><span data-i18n="terms_title"></span></span><i class="fas fa-chevron-right"></i></button>
+</div>
+</div>
+<div class="content-card">
+<h2 data-i18n="info_title"></h2>
+<div class="highlight-box"><h3 data-i18n="info_about_title"></h3><p data-i18n="info_about_text"></p></div>
+<h3 data-i18n="info_mission_title"></h3><p data-i18n="info_mission_text"></p>
+<h3 data-i18n="info_how_title"></h3><p data-i18n="info_how_text"></p>
+<h3 data-i18n="info_price_title"></h3><p data-i18n="info_price_text"></p>
+<h3 data-i18n="info_acc_title"></h3><p data-i18n="info_acc_text"></p>
+<h3 data-i18n="info_disc_title"></h3><p data-i18n="info_disc_text"></p>
+<p><strong data-i18n="info_updated"></strong> 2026</p>
+</div>
+<div class="about-card"><h3><i class="fas fa-balance-scale"></i> <span data-i18n="aff_title"></span></h3><p data-i18n="aff_text"></p></div>
+<div class="content-card">
+<h2 data-i18n="blog_sec_title"></h2>
+<p data-i18n="blog_sec_intro"></p>
+<div class="highlight-box">
+<h4 data-i18n="blog_offer_title"></h4>
+<p data-i18n="blog_offer_text"></p>
+</div>
+<p data-i18n="blog_sec_footer"></p>
+</div>
+<div class="content-card">
+<h2 data-i18n="blog_all_title"></h2>
+<div class="blog-post">
+<h3 data-i18n="bp1_title"></h3>
+<p data-i18n="bp1_text"></p>
+<div class="highlight-box"><h4 data-i18n="bp1_sub"></h4><p data-i18n="bp1_list"></p></div>
+<p data-i18n="bp1_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp2_title"></h3>
+<p data-i18n="bp2_text"></p>
+<p data-i18n="bp2_list"></p>
+<p data-i18n="bp2_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp3_title"></h3>
+<p data-i18n="bp3_text"></p>
+<div class="highlight-box"><h4 data-i18n="bp3_sub"></h4><p data-i18n="bp3_list"></p></div>
+<p data-i18n="bp3_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp4_title"></h3>
+<p data-i18n="bp4_text"></p>
+<p data-i18n="bp4_ideal"></p>
+<p data-i18n="bp4_list"></p>
+<p data-i18n="bp4_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp5_title"></h3>
+<p data-i18n="bp5_text"></p>
+<div class="highlight-box"><h4 data-i18n="bp5_sub"></h4><p data-i18n="bp5_list"></p></div>
+<p data-i18n="bp5_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp6_title"></h3>
+<p data-i18n="bp6_text"></p>
+<div class="highlight-box"><h4 data-i18n="bp6_sub"></h4><p data-i18n="bp6_list"></p></div>
+<p data-i18n="bp6_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp7_title"></h3>
+<p data-i18n="bp7_text"></p>
+<p data-i18n="bp7_list"></p>
+<p data-i18n="bp7_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp8_title"></h3>
+<p data-i18n="bp8_text"></p>
+<div class="highlight-box"><h4 data-i18n="bp8_sub"></h4><p data-i18n="bp8_list"></p></div>
+<p data-i18n="bp8_footer"></p>
+</div>
+<div class="blog-post">
+<h3 data-i18n="bp9_title"></h3>
+<p data-i18n="bp9_text"></p>
+<p data-i18n="bp9_list"></p>
+<p data-i18n="bp9_footer"></p>
+</div>
+</div>
+<div class="content-card">
+<h2 data-i18n="about_svc_title"></h2>
+<p data-i18n="about_svc_text1"></p>
+<p data-i18n="about_svc_text2"></p>
+</div>
+</main>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg"></span></div>
+<div class="modal-overlay" id="settingsModal">
+<div class="modal-box">
+<div class="modal-head"><h2><i class="fas fa-cog"></i> <span data-i18n="settings_title"></span></h2><button class="modal-close" data-close="settingsModal"><i class="fas fa-times"></i></button></div>
+<div class="modal-body">
+<div class="settings-group"><label data-i18n="language_label"></label><div class="lang-grid" id="langGrid"></div></div>
+<div class="settings-group"><label data-i18n="theme_label"></label><div class="option-row"><button class="opt-btn" data-theme="dark"><i class="fas fa-moon"></i> <span data-i18n="theme_dark"></span></button><button class="opt-btn" data-theme="light"><i class="fas fa-sun"></i> <span data-i18n="theme_light"></span></button></div></div>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="privacyModal">
+<div class="modal-box">
+<div class="modal-head"><h2><i class="fas fa-shield-alt"></i> <span data-i18n="privacy_title"></span></h2><button class="modal-close" data-close="privacyModal"><i class="fas fa-times"></i></button></div>
+<div class="modal-body" id="privacyContent">
+<p>Affiliate Product Showcase app respects the privacy of its users. This page explains what information is collected when you use our app, how it is used, and your rights.</p>
+<h3>1. Information Collection and Use</h3>
+<p>For a better experience while using our Service, we may require you to provide us with certain personally identifiable information. The information we request will be retained on your device and is not collected by us in any way. The app does use third-party services that may collect information used to identify you.</p>
+<h3>2. Third-Party Services</h3>
+<p>Links to the privacy policies of third-party service providers used by the app:</p>
+<ul><li>Google Play Services</li><li>AdMob</li><li>Google Analytics for Firebase</li><li>Firebase Crashlytics</li></ul>
+<h3>3. Log Data</h3>
+<p>We want to inform you that whenever you use our Service, in the case of an error in the app, we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.</p>
+<h3>4. Cookies</h3>
+<p>Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory. This Service does not use these "cookies" explicitly. However, the app may use third-party code and libraries that use "cookies" to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.</p>
+<h3>5. Service Providers</h3>
+<p>We may employ third-party companies and individuals for the following reasons:</p>
+<ul><li>To facilitate our Service;</li><li>To provide the Service on our behalf;</li><li>To perform Service-related services; or</li><li>To assist us in analyzing how our Service is used.</li></ul>
+<p>We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.</p>
+<h3>6. Security</h3>
+<p>The Affiliate Product Showcase app maker and makers are not responsible for any liability and damages. All responsibility belongs to the user. We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+<h3>7. Links to Other Sites</h3>
+<p>This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p>
+<h3>8. Children's Privacy</h3>
+<p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to take necessary actions.</p>
+<h3>9. Changes to This Privacy Policy</h3>
+<p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. This policy is effective as of 2026-11-01.</p>
+<h3>10. Contact Us</h3>
+<p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <strong>daastudio42@gmail.com</strong>.</p>
+</div>
+</div>
+</div>
+<div class="modal-overlay" id="termsModal">
+<div class="modal-box">
+<div class="modal-head"><h2><i class="fas fa-gavel"></i> <span data-i18n="terms_title"></span></h2><button class="modal-close" data-close="termsModal"><i class="fas fa-times"></i></button></div>
+<div class="modal-body" id="termsContent">
+<p>By downloading or using the app, these terms will automatically apply to you – you should therefore make sure that you read them carefully before using the app. The Affiliate Product Showcase app maker and makers are not responsible for any liability and damages. All responsibility belongs to the user. You are not allowed to copy or modify the app, any part of the app, or our trademarks in any way. You are not allowed to attempt to extract the source code of the app, and you also should not try to translate the app into other languages or make derivative versions. The app itself and all the trademarks, copyright, database rights, and other intellectual property rights related to it still belong to the developer.</p>
+<p>The Affiliate Product Showcase app stores and processes personal data that you have provided to us in order to provide our Service. It is your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone's security features, and it could mean that the Affiliate Product Showcase app won't work properly or at all.</p>
+<h3>Third-Party Services</h3>
+<p>The app does use third-party services that declare their own Terms and Conditions. Links to the Terms and Conditions of third-party service providers used by the app:</p>
+<ul><li>Google Play Services</li><li>AdMob</li><li>Google Analytics for Firebase</li><li>Firebase Crashlytics</li></ul>
+<h3>Limitation of Liability</h3>
+<p>You should be aware that there are certain things for which the developer will not take responsibility. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi or provided by your mobile network provider, but the developer cannot take responsibility for the app not working at full functionality if you do not have access to Wi-Fi and you do not have any of your data allowance left. If you are using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third-party charges.</p>
+<p>In using the app, you are accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e., region or country) without turning off data roaming. If you are not the bill payer for the device on which you are using the app, please be aware that we assume that you have received permission from the bill payer for using the app. Along the same lines, the developer cannot always take responsibility for the way you use the app; i.e., you need to make sure that your device stays charged – if it runs out of battery and you cannot turn it on to avail the Service, the developer cannot accept responsibility.</p>
+<p>With respect to the developer's responsibility for your use of the app, when you are using the app, it is important to bear in mind that although we endeavor to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. The developer accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.</p>
+<p>At some point, we may wish to update the app. The app is currently available on Android – the requirements for the system (and for any additional systems we decide to extend the availability of the app to) may change, and you will need to download the updates if you want to keep using the app. The developer does not promise that it will always update the app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you. We may also wish to stop providing the app and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app and (if needed) delete it from your device.</p>
+<h3>Changes to These Terms and Conditions</h3>
+<p>We may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page. These terms and conditions are effective as of 2026-11-01.</p>
+<h3>Contact Us</h3>
+<p>If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us at <strong>daastudio42@gmail.com</strong>.</p>
+</div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
